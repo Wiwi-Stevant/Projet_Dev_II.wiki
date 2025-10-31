@@ -1,0 +1,88 @@
+# Page principale du projet
+
+***
+
+## Infos
+### Membres du groupe
+* Étudiant 1 — FOFANA Oumou
+* Étudiant 2 — KAWALKOUSKY Anthony
+* Étudiant 3 — LELIEVRE Léo
+* Étudiant 4 — STEVANT William
+
+### Sujet du groupe
+> Créé un programme pour créé des flash card et les étudier
+
+***
+## Validations individuelles
+* [Validation Étudiant 1 – FOFANA Oumou](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant1.md)
+* [Validation Étudiant 2 – KAWALKOUSKY Anthony](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant2.md)
+* [Validation Étudiant 3 – LELIEVRE Léo](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant3.md)
+* [Validation Étudiant 4 – STEVANT William](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant4.md)
+
+***
+## Projet
+### 1. Rédiger un cahier des charges fonctionnel
+**1.1 Cahier des Charges**
+[Lien vers le cahier des charges](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Cahier_des_charges.md)
+
+**Fournir le texte de la conversation réalisée avec le chatbot !**
+→ [Échange avec le bot](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Echange_Bot.md)
+
+***
+### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
+**2.1 Diagrammes de classes**
+> (++) Les diagrammes UML sont corrects et répondent au besoin.
+
+**2.2 EPIC / User stories**
+> (+) L’application est découpée en EPIC et User Stories.
+
+**2.3 Application obtenue**
+> (+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).
+
+***
+### 3. Écrire une application Python en suivant les bonnes pratiques de programmation
+**3.1 Bonnes pratiques**
+> (+) Respect des bonnes pratiques : choix des variables, style PEP8, structures de contrôle claires, mise en page…
+
+**3.2 IDE et Linter**
+> (+) Utilisation d’un IDE avec un linter adéquatement configuré.
+
+**3.3 MVP**
+> (+) Un MVP a été réalisé.
+
+**3.4 Interface console**
+> (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
+
+**3.5 Cohérence**
+> (+) Le code correspond aux diagrammes de classes.
+
+**3.6 Interface GUI**
+> (+++) Programme Python interactif avec interface graphique claire et ergonomique.
+
+**3.7 Fichiers**
+> (++) Manipulation de fichiers.
+
+**3.8 Qualité**
+> (+++) Application de qualité : technique, stable, sans bug.
+
+***
+### 4. Valider le code produit
+**4.1 Testing**
+> (++) Tests réalisés, politique de tests et code coverage.
+
+***
+### 5. Comprendre et participer à l’organisation d’un projet informatique
+**5.1 Projet**
+> (++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :
+
+1. Analyse
+2. Planning
+3. Design
+4. Développement
+5. Testing
+6. Déploiement
+7. Maintenance
+8. Évaluation
+
+***
+_Dernière mise à jour : [31/10/2025]_
