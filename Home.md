@@ -26,7 +26,7 @@
 [Lien vers le cahier des charges](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Cahier_des_charges.md)
 
 **Fournir le texte de la conversation réalisée avec le chatbot !**
-→ [Échange avec le bot](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Echange_Bot.md)
+→ [Échange avec le bot](https://chatgpt.com/share/690372ce-0224-800c-8f7c-e4af33502ef1)
 
 ***
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
