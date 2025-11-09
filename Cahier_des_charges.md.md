@@ -23,12 +23,12 @@ M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’orga
 * Pas de connexion à des bases de données externes : stockage local uniquement.
 
 ## 4. Fonctionnalités attendues¨
-*-** Gestion de cartes: ** Création, suppression de cartes avec le texte, image, son. Organisation par catégories.
-*-** Mode révision: ** Affichage des cartes en recto-verso, marquage "connue / à revoir", répétition espacée possible.
-*-** Mode quiz: ** QCM, vrai/faux, ou saisie libre; score et correction automatique.
-*-** Statistiques: ** Suivi du taux de réussite, progression par thème, nombre de cartes maitrisées.
-*-** Interface utilisateur: ** Navigation intuitive, design épuré, mode clair / sombre, retour visuel et sonore facultatif.
-*-** Sauvegarde: ** Sauvegarde automatique locale et possibilité d'export / import des données.
+* **Gestion de cartes:** Création, suppression de cartes avec le texte, image, son. Organisation par catégories.
+* **Mode révision:** Affichage des cartes en recto-verso, marquage "connue / à revoir", répétition espacée possible.
+* **Mode quiz:** QCM, vrai/faux, ou saisie libre; score et correction automatique.
+* **Statistiques:** Suivi du taux de réussite, progression par thème, nombre de cartes maitrisées.
+* **Interface utilisateur:** Navigation intuitive, design épuré, mode clair / sombre, retour visuel et sonore facultatif.
+* **Sauvegarde:** Sauvegarde automatique locale et possibilité d'export / import des données.
 
 ## 5. Contraintes techniques et autres
 * Nous devons utiliser python 3.x, et au niveau des outils imposés, nous devons nous servir de Github. Il faut également que l'application se lance rapidement et qu'elle ne consomme pas trop de ressources.
@@ -40,14 +40,14 @@ M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’orga
 * _Voir l'excel_
 
 ## 8. Critères de validation / acceptation
-* - Possibilité de rajouter / supprimer / modifier les cartes
-* - Utilisation de carte dans le quizz
-* - Afficher ses points après un quizz
-* - Sauvegarde des cartes en mode hors ligne
-* - Affichage par interface graphique et utilisation en console
-* - Aucun bug
-* - Le système de progression fonctionne: les fiches marquées comme "non maîtrisées", reviennent plus souvent
-* - Statistiques de l'évolution du joueur
+* Possibilité de rajouter / supprimer / modifier les cartes
+* Utilisation de carte dans le quizz
+* Afficher ses points après un quizz
+* Sauvegarde des cartes en mode hors ligne
+* Affichage par interface graphique et utilisation en console
+* Aucun bug
+* Le système de progression fonctionne: les fiches marquées comme "non maîtrisées", reviennent plus souvent
+* Statistiques de l'évolution du joueur
 
 ## 9. Ressources et responsabilités
 * 
