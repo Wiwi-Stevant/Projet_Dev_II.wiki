@@ -53,4 +53,4 @@ M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’orga
 * 
 
 ## 10. Annexes
-* 
+* [Voir UML](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.1-Diagrammes-de-classes)
