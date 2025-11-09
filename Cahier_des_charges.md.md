@@ -37,7 +37,7 @@ M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’orga
 * Les données seront stockées sous format JSON dans un fichier externe.
 
 ## 7. Livrables et échéances
-* _Voir l'excel_
+* [_Voir l'excel_](https://ephec.sharepoint.com/:x:/r/sites/Etudiants-DevII-Python-2025/_layouts/15/Doc.aspx?sourcedoc=%7B840DAEFC-8D69-4550-B5D7-740382DE6AFD%7D&file=Projet-Evaluation.xlsx&action=default&mobileredirect=true)
 
 ## 8. Critères de validation / acceptation
 * Possibilité de rajouter / supprimer / modifier les cartes
