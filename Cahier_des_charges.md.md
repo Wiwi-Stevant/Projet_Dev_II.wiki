@@ -10,7 +10,7 @@ M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’orga
 * Suivre les progrès et afficher des statistiques simples (ex : nombre de fiches bien connues, fiches à revoir).
 
 ## 3. Périmètre et limites
-**Périmètre : **
+**Périmètre :**
 * Faire le tout en python
 * Application en locale
 * Gestion et révision de cartes mémoires
