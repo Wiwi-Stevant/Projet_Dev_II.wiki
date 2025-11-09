@@ -32,6 +32,7 @@
 ***
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 **2.1 Diagrammes de classes**
+* [Voir UML](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.1-Diagrammes-de-classes)
 > (++) Les diagrammes UML sont corrects et répondent au besoin.
 
 **2.2 EPIC / User stories**
