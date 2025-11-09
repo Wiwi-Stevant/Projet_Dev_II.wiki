@@ -9,9 +9,7 @@ KAWALKOUSKY Anthony
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
+Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les mettre en commun. Ensuite, j'ai réécrit au propre les points 4 à 8 compris.
 
 ***
 
