@@ -34,6 +34,7 @@
 > (++) Les diagrammes UML sont corrects et répondent au besoin.
 
 **2.2 EPIC / User stories**
+[Voir les Epic / User stories](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.2-EPIC---User-stories)
 > (+) L’application est découpée en EPIC et User Stories.
 
 **2.3 Application obtenue**
