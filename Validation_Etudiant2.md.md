@@ -15,8 +15,7 @@ Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
-_(Contenu et qualité suffisants.)_
+Nous avons ici aussi, réalisé chacun un diagramme UML de notre côté et avons mis au commun par après afin d'avoir les idées de chacun.
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
