@@ -9,7 +9,8 @@ LELIEVRE Léo
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.
+Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.  
+Voici ma partie : 
 ## 1.	Contexte et définition du problème
 M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’organiser. Il cherche une méthode simple, agréable et hors ligne pour retenir ses cours et connaissances. 
 ## 2.	Objectifs du projet
