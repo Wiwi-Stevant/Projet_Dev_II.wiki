@@ -107,7 +107,8 @@ Diagrammes
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 [### 2. Séance 1 — Diagramme UML] 
 
-_Comme pour le cahier des charge on en travaillé chacun de son coté puis on a  fait un diagramme commun
+![alt ](<img width="1036" height="756" alt="Capture d&#39;écran 2025-11-13 123817" src="https://github.com/user-attachments/assets/4e20832f-a2ab-420b-8d86-814f96d8148e" />)
+-Comme pour le cahier des charge on en travaillé chacun de son coté puis on a  fait un diagramme commun
 
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
