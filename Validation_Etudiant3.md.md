@@ -9,7 +9,10 @@ LELIEVRE Léo
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.
+Nous avons fais un cahier des charge chacun pour ensuite l
+[CahierDesCharges.docx](https://github.com/user-attachments/files/23523647/CahierDesCharges.docx)
+es mettre en commun et garder le meilleur de chaque.  
+
 _Les avez-vous relues, complétées et corrigées ?_
 _(Contenu et qualité suffisants.)_
 
