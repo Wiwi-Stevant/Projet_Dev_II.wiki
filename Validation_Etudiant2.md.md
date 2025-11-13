@@ -10,7 +10,6 @@ KAWALKOUSKY Anthony
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les mettre en commun. Ensuite, j'ai réécrit au propre les points 4 à 8 compris.
-[CDC.docx](https://github.com/user-attachments/files/23523650/CDC.docx)
 
 
 ***
@@ -18,6 +17,7 @@ Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
 Nous avons ici aussi, réalisé chacun un diagramme UML de notre côté et avons mis au commun par après afin d'avoir les idées de chacun.
+Voici mon diagramme personnel:
 <img width="639" height="350" alt="image" src="https://github.com/user-attachments/assets/d1a02d00-1a17-4e1c-a306-34b7d9142f30" />
 
 
