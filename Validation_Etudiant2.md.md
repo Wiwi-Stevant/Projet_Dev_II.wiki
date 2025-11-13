@@ -10,6 +10,71 @@ KAWALKOUSKY Anthony
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les mettre en commun. Ensuite, j'ai réécrit au propre les points 4 à 8 compris.
+Voici mon cahier des charges : 
+
+1.	Contexte et définition du problème
+
+Les personnes ayant le besoin d’apprendre quoi que ce soit, ont besoin d’outils efficaces afin de pouvoir mémoriser facilement. Pour cela il existe déjà de nombreux moyens mais ceux-ci nécessitent soit un abonnement, une connexion internet et/ou sont peu personnalisables.
+
+2.	Objectifs du projet
+
+L’objectif de ce projet est donc de concevoir une application de révision hors ligne, locale, intuitive, et permettant à l’utilisateur de créer ses propres cartes mémoire et quiz. Cela afin de faciliter l’apprentissage et de le faire sous forme de jeu. Il sera également possible de suivre les statistiques de progression et de réussite.
+
+3.	Périmètre et limites
+
+Périmètre : 
+	- Application en locale
+	- Gestion et révision de cartes mémoires
+	- Système de quizz interactif
+	- Suivi des performances
+	-GUI
+Limites :
+-Pas de synchro en ligne
+-Un seul utilisateur par installation
+-Faire le tout en python
+
+4.	Fonctionnalités attendues
+
+-	Gestion des cartes : Création, édition, suppression de cartes avec texte, image, son. Organisation par catégories ou thèmes.
+-	Mode révision : Affichage des cartes en recto-verso, marquage “connue / à revoir”, répétition espacée possible.
+-	Mode quiz : QCM, vrai/faux, ou saisie libre ; score et correction automatique.
+-	Statistiques : Suivi du taux de réussite, progression par thème, nombre de cartes maîtrisées.
+-	Interfaces utilisateur : Navigation intuitive, design épuré, mode clair/sombre, retour visuel et sonore facultatif.
+-	Sauvegarde : Sauvegarde automatique locale et possibilité d’export/import des données.
+
+5.	Contraintes techniques et autres
+
+-	Type de contrainte : Description.
+-	Technique : Application fonctionnant hors ligne, sans serveur externe.
+-	Langage recommandé : Python (Tkinter ou PyQt) ou JavaScript (HTML/CSS/JS) pour une application locale.
+-	Performance : Lancement rapide, faible consommation de ressources.
+-	Sécurité : Données stockées uniquement en local.
+-	Ergonomie / design : Interface simple, adaptée à un usage récurrent. Palette douce (bleu pastel, beige, vert tendre).
+-	Accessibilité : Texte lisible, boutons clairs, navigation au clavier possible.
+
+6.	Données, stockage et intégration
+
+Stockage en interne dans un fichier JSON.
+
+7.	Livrables et échéances
+
+À rendre pour la séance 4.
+Voir l’excel.
+
+8.	Critères de validation / acceptation 
+
+-L’application se lance et fonctionne sans connexion Internet.
+-L’utilisateur peut créer, modifier et supprimer des cartes effectuer des révisions, réaliser des quiz avec score, consulter ses statistiques.
+-Les données sont bien enregistrées et récupérées localement.
+-L’interface est fluide, intuitive et respecte la charte graphique.
+-Aucun bug bloquant n’est présent après les tests utilisateurs.
+
+9.	Ressources et responsabilités 
+
+10.	Annexes
+
+
+
 
 
 ***
