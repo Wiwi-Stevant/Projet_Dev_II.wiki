@@ -11,27 +11,27 @@ LELIEVRE Léo
 ### 1. Séance 1 — Cahier des charges
 Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.  
 Voici ma partie : 
-## 1.	Contexte et définition du problème
+### 1.	Contexte et définition du problème
 M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’organiser. Il cherche une méthode simple, agréable et hors ligne pour retenir ses cours et connaissances. 
-## 2.	Objectifs du projet
+### 2.	Objectifs du projet
 L’objectif et de créer une application, simple, efficace et hors connexion pour permettre à l’utilisateur de créer et centraliser des cartes mémoire et des quiz pour simplifier les révisions. Il faut pouvoir mesurer ses progrès via des quiz et des statistiques.
-## 3.	Périmètre et limites
+### 3.	Périmètre et limites
 L’application doit être utilisable sur ordinateur avec comme fonctionnalités principales : la gestion de cartes mémoires, des quiz et des statistiques de suivi personnel. Dans la première version il ne faut pas de synchronisation en ligne, pas de support mobile, pas de fonctionnalités avancées comme le cloud ou l’audio.
-## 4.	Fonctionnalités attendues
+### 4.	Fonctionnalités attendues
 Il faut pouvoir ajouter, modifier et supprimer des cartes. Il faut un mode révision avec des cartes recto-verso (un coté avec la question l’autre avec la réponse). Dans ce mode révision il faut pouvoir marquer les cartes connues et à revoir. Il faut pouvoir générer des quiz avec des QCM, vrai/faux et saisie libre. Il faut avoir un affichage de statistiques (score, taux de réussite, progression par thème). Il faut un système de sauvegarde c’est-à-dire un stockage automatique en local des cartes, résultats et statistiques. Il faut un interface utilisateur clair et lisible avec un mode clair et sombre.
-## 5.	Contraintes techniques et autres
+### 5.	Contraintes techniques et autres
 L’application doit fonctionner hors ligne. L’application doit être faite en Python. L’application doit être compatible Windows, Linux et macOS. L’application doit être légère avec un démarrage rapide et une faible consommation de ressources.
-## 6.	Données, stockage et intégration
+### 6.	Données, stockage et intégration
 Types de données : données utilisateur (cartes, thèmes, résultats), fichiers médias facultatifs (images, audio)
 Format de stockage : JSON
 Intégrations : pas de dépendance externe, import/export de cartes en option
-## 7.	Livrables et échéances
+### 7.	Livrables et échéances
 _à déterminer_
-## 8.	Critères de validation / acceptation
+### 8.	Critères de validation / acceptation
 _..._
-## 9.	Ressources et responsabilités
+### 9.	Ressources et responsabilités
 _a déterminer_
-## 10.	Annexes
+### 10.	Annexes
 _..._
 
 _Les avez-vous relues, complétées et corrigées ?_
@@ -41,8 +41,10 @@ _(Contenu et qualité suffisants.)_
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-Nous avons créé un diagramme chacun pour ensuite les mettre en commun et garder le meilleur de chaque
-_(Contenu et qualité suffisants.)_
+Nous avons créé un diagramme chacun pour ensuite les mettre en commun et garder le meilleur de chaque.  
+Voici mon diagramme :   
+<img width="509" height="464" alt="UML_perso" src="https://github.com/user-attachments/assets/34363989-01b6-4a32-aa3a-4ac963f5fb01" />
+
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
