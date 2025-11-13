@@ -9,7 +9,7 @@ LELIEVRE Léo
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-_Quelles parties du cahier des charges avez-vous rédigées ?_
+Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.
 _Les avez-vous relues, complétées et corrigées ?_
 _(Contenu et qualité suffisants.)_
 
@@ -17,7 +17,7 @@ _(Contenu et qualité suffisants.)_
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
+Nous avons créé un diagramme chacun pour ensuite les mettre en commun et garder le meilleur de chaque
 _(Contenu et qualité suffisants.)_
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
