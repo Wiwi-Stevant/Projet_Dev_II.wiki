@@ -15,7 +15,7 @@ Nous avons tous créé un cahier des charges différents pour ensuite mettre en 
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-comme
+Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en créé un ensemble.
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
