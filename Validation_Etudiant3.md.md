@@ -9,9 +9,29 @@ LELIEVRE Léo
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-Nous avons fais un cahier des charge chacun pour ensuite l
-[CahierDesCharges.docx](https://github.com/user-attachments/files/23523647/CahierDesCharges.docx)
-es mettre en commun et garder le meilleur de chaque.  
+Nous avons fais un cahier des charge chacun pour ensuite les mettre en commun et garder le meilleur de chaque.
+## 1.	Contexte et définition du problème
+M. Jean-Révise est un étudiant passionné d’histoire qui a du mal a s’organiser. Il cherche une méthode simple, agréable et hors ligne pour retenir ses cours et connaissances. 
+## 2.	Objectifs du projet
+L’objectif et de créer une application, simple, efficace et hors connexion pour permettre à l’utilisateur de créer et centraliser des cartes mémoire et des quiz pour simplifier les révisions. Il faut pouvoir mesurer ses progrès via des quiz et des statistiques.
+## 3.	Périmètre et limites
+L’application doit être utilisable sur ordinateur avec comme fonctionnalités principales : la gestion de cartes mémoires, des quiz et des statistiques de suivi personnel. Dans la première version il ne faut pas de synchronisation en ligne, pas de support mobile, pas de fonctionnalités avancées comme le cloud ou l’audio.
+## 4.	Fonctionnalités attendues
+Il faut pouvoir ajouter, modifier et supprimer des cartes. Il faut un mode révision avec des cartes recto-verso (un coté avec la question l’autre avec la réponse). Dans ce mode révision il faut pouvoir marquer les cartes connues et à revoir. Il faut pouvoir générer des quiz avec des QCM, vrai/faux et saisie libre. Il faut avoir un affichage de statistiques (score, taux de réussite, progression par thème). Il faut un système de sauvegarde c’est-à-dire un stockage automatique en local des cartes, résultats et statistiques. Il faut un interface utilisateur clair et lisible avec un mode clair et sombre.
+## 5.	Contraintes techniques et autres
+L’application doit fonctionner hors ligne. L’application doit être faite en Python. L’application doit être compatible Windows, Linux et macOS. L’application doit être légère avec un démarrage rapide et une faible consommation de ressources.
+## 6.	Données, stockage et intégration
+Types de données : données utilisateur (cartes, thèmes, résultats), fichiers médias facultatifs (images, audio)
+Format de stockage : JSON
+Intégrations : pas de dépendance externe, import/export de cartes en option
+## 7.	Livrables et échéances
+_à déterminer_
+## 8.	Critères de validation / acceptation
+_..._
+## 9.	Ressources et responsabilités
+_a déterminer_
+## 10.	Annexes
+_..._
 
 _Les avez-vous relues, complétées et corrigées ?_
 _(Contenu et qualité suffisants.)_
