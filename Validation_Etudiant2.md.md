@@ -10,14 +10,14 @@ KAWALKOUSKY Anthony
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Nous avons rédigé un cahier des charges chacun, afin de les comparer et de les mettre en commun. Ensuite, j'ai réécrit au propre les points 4 à 8 compris.
-[Cahier des charges personnel]([CDC.docx](https://github.com/user-attachments/files/23523612/CDC.docx))
+[CDC.docx](https://github.com/user-attachments/files/23523650/CDC.docx)
+
 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
 Nous avons ici aussi, réalisé chacun un diagramme UML de notre côté et avons mis au commun par après afin d'avoir les idées de chacun.
-[Diagramme UML personnel]([Diagramme sans nom.drawio](https://github.com/user-attachments/files/23523623/Diagramme.sans.nom.drawio))
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
