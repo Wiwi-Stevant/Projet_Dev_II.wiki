@@ -9,13 +9,103 @@ FOFANA Oumou
 
 ## Rédiger un cahier des charges fonctionnel
 
-[### 1. Séance 1 — Cahier des charges](url:https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Cahier_des_charges.md)_ Chaque membre du groupe a fait un cahier de charge de son coté puis on a pris le meilleur de chacun pour en faire un plus complet.
+[### 1. Séance 1 — Cahier des charges]
+_ Chaque membre du groupe a fait un cahier de charge de son coté puis on a pris le meilleur de chacun pour en faire un plus complet.
 
+[Cahier des charges – DEV II
+1. Contexte et définition du problème
+Jean a besoin d’un outil simple et ludique pour réviser ses connaissances. Actuellement, la révision se fait avec des fiches papier ou des fichiers dispersés sur l’ordinateur, ce qui entraîne des difficultés pour suivre sa progression et pour savoir quelles fiches revoir.
+Le projet vise à créer une application Python qui centralise les fiches, guide la révision quotidienne et adapte la fréquence des révisions selon le niveau de maîtrise de Jean.
+2. Objectifs du projet
+Fournir une interface graphique intuitive pour réviser des fiches de manière interactive.
+Permettre l’ajout, la modification et la suppression de fiches de révision (texte, images, sons).
+Implémenter un système simple de répétition espacée, qui adapte la fréquence des révisions selon les performances de Jean.
+Offrir une solution 100 % hors ligne, sans dépendance Internet.
+Suivre les progrès et afficher des statistiques simples (ex : nombre de fiches bien connues, fiches à revoir).
+
+3. Périmètre et limites
+Périmètre :
+Application Python desktop (Tkinter).
+Gestion des fiches de révision texte, image et son.
+Suivi de progression simple.
+Limites :
+Pas de version web ou mobile dans cette phase.
+Pas de connexion à des bases de données externes : stockage local uniquement.
+Pas d’intelligence artificielle complexe ; le système de répétition est basé sur des règles simples.
+ 
+4. Fonctionnalités attendues
+Gestion des fiches : création, modification, suppression.
+Affichage interactif : une fiche à la fois avec texte, image et son (optionnel).
+Boutons de progression : “Je connais”, “J’hésite”, “Je ne connais pas”.
+Sélection intelligente : les fiches moins maîtrisées apparaissent plus souvent.
+Suivi : statistiques simples de révision.
+Interface claire et ludique (couleurs, polices lisibles).
+Sauvegarde automatique des données locales (JSON ou CSV).
+
+
+
+
+
+5. Contraintes techniques et autres
+Langage : Python 3.x
+Application 100 % hors ligne.
+Interface simple, facile à utiliser pour Jean.
+
+
+
+6. Données, stockage et intégration
+Fiches stockées localement dans un fichier JSON (fiches.json).
+Les images et sons stockés dans des dossiers séparés (images/, sons/).
+Chaque fiche contient :
+Question / texte
+Réponse
+Niveau de maîtrise
+Chemin de l’image et du son (optionnel)
+
+
+
+7. Livrables et échéances
+Livrables :
+Code source Python complet.
+Fichiers JSON pour les fiches.
+
+
+Dossier images/ et sons/ avec exemples.
+
+
+Manuel d’utilisation simple (1-2 pages).
+Échéances proposées :  (voir excel)
+Semaine 1 :
+Semaine 2 :
+Semaine 3 :
+Semaine 4 :
+
+
+
+8. Critères de validation / acceptation
+Jean peut créer, modifier et supprimer des fiches.
+Une fiche apparaît à l’écran avec texte, image et son si disponibles.
+Le système de progression fonctionne : les fiches “non maîtrisées” reviennent plus souvent.
+Les données sont sauvegardées et peuvent être rechargées après fermeture.
+L’interface est claire et utilisable par Jean.
+
+
+
+9. Ressources et responsabilités
+Ressources :
+Environnement Python 3.x
+Bibliothèques : Tkinter, Pillow, playsound
+Dossiers de stockage locaux (images/, sons/)
+Répartition des responsabilités : A faire
+Chaque membre teste également les fonctionnalités des autres pour garantir le bon fonctionnement global.
+10. Annexes ( A ajouter)
+Exemple de structure de dossiers 
+Diagrammes
+]
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 [### 2. Séance 1 — Diagramme UML] 
-(https://cdn.discordapp.com/attachments/1430842213524574259/1438125677009178787/UMLFinalV1.drawio?ex=69166728&is=691515a8&hm=5926c6b415944eccaf6aa48b32b97c1b4e9757512f2844755c7f0805a88f3035&)
 
 _Comme pour le cahier des charge on en travaillé chacun de son coté puis on a  fait un diagramme commun
 
