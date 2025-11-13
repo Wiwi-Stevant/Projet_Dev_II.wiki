@@ -9,16 +9,13 @@ STEVANT William
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
+Nous avons tous créé un cahier des charges différents pour ensuite mettre en commun en en créant un qui regroupe le meilleur de chacun.
 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
-_(Contenu et qualité suffisants.)_
+comme
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
