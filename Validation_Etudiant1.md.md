@@ -8,17 +8,17 @@ FOFANA Oumou
 ***
 
 ## Rédiger un cahier des charges fonctionnel
-### 1. Séance 1 — Cahier des charges
-_Quelles parties du cahier des charges avez-vous rédigées ?_
-_Les avez-vous relues, complétées et corrigées ?_
-_(Contenu et qualité suffisants.)_
+
+[### 1. Séance 1 — Cahier des charges](url:https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Cahier_des_charges.md)_ Chaque membre du groupe a fait un cahier de charge de son coté puis on a pris le meilleur de chacun pour en faire un plus complet.
 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
-### 2. Séance 1 — Diagramme UML
-_À quelles parties du diagramme de classes avez-vous collaboré ?_
-_(Contenu et qualité suffisants.)_
+[### 2. Séance 1 — Diagramme UML] 
+(url:https://cdn.discordapp.com/attachments/1430842213524574259/1438125677009178787/UMLFinalV1.drawio?ex=69166728&is=691515a8&hm=5926c6b415944eccaf6aa48b32b97c1b4e9757512f2844755c7f0805a88f3035&)
+
+_Comme pour le cahier des charge on en travaillé chacun de son coté puis on a  fait un diagramme commun
+
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
