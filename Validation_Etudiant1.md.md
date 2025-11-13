@@ -15,7 +15,7 @@ FOFANA Oumou
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 [### 2. Séance 1 — Diagramme UML] 
-(url:https://cdn.discordapp.com/attachments/1430842213524574259/1438125677009178787/UMLFinalV1.drawio?ex=69166728&is=691515a8&hm=5926c6b415944eccaf6aa48b32b97c1b4e9757512f2844755c7f0805a88f3035&)
+(https://cdn.discordapp.com/attachments/1430842213524574259/1438125677009178787/UMLFinalV1.drawio?ex=69166728&is=691515a8&hm=5926c6b415944eccaf6aa48b32b97c1b4e9757512f2844755c7f0805a88f3035&)
 
 _Comme pour le cahier des charge on en travaillé chacun de son coté puis on a  fait un diagramme commun
 
