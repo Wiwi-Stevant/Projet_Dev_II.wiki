@@ -115,15 +115,23 @@ Diagrammes
 ### 3. Séance 1 — Base OO
 `Principes orienté-objet :`
 class Carte:
+
     def _init_(self, id: int, question: str, reponse: str, niveau: int = 1, image=None):
+
         self.id = id
+
         self.question = question
+
         self.repnse = reponse
+
         self.niveau = niveau
+
         self.image = image
 
     def changer_niveau(self, id: int):
+
         """Change le niveau en fonction d'un id reçu (ex: résultat du quiz)."""
+
         self.niveau = id
         return self.niveau
 
@@ -131,8 +139,11 @@ class Carte:
 
 
 class Chapitre:
+
     def _init_(self, nom: str):
+
         self.nom = nom
+
         self.cartes = {}   # dict des cartes : {id: Carte}
 
     def cree_cartes(self, id: int, question: str, reponse: str):
