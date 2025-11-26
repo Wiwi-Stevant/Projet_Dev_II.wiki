@@ -114,6 +114,7 @@ Diagrammes
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 `Principes orienté-objet :`
+
 class Carte:
 
     def _init_(self, id: int, question: str, reponse: str, niveau: int = 1, image=None):
@@ -147,14 +148,20 @@ class Chapitre:
         self.cartes = {}   # dict des cartes : {id: Carte}
 
     def cree_cartes(self, id: int, question: str, reponse: str):
+
         """Crée une nouvelle carte et l'ajoute au dictionnaire."""
+
         self.cartes[id] = Carte(id, question, reponse)
 
+
     def cree_titre(self, titre: str):
+
         """Change le nom du chapitre."""
+
         self.nom = titre
 
     def supprimer_carte(self, id: int):
+
         """Supprime une carte via son id"""
         if id in self.cartes:
             del self.cartes[id]
@@ -169,10 +176,15 @@ class Chapitre:
 
 
 class FlashCards:
+
     def _init_(self, chapitre):
+
         # On garde le chapitre et la liste des IDs des cartes
+
         self.chapitre = chapitre
+
         self.ids = list(chapitre.cartes.keys())
+
         self.index = 0
 
     def retourner(self):
