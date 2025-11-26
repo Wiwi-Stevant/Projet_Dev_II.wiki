@@ -113,7 +113,7 @@ Diagrammes
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-`_**_Principes orienté-objet : définir, instancier et utiliser._**_`
+_**_Principes orienté-objet : définir, instancier et utiliser._**_
 class Carte:
     def _init_(self, id: int, question: str, reponse: str, niveau: int = 1, image=None):
         self.id = id
