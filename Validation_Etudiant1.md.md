@@ -113,7 +113,7 @@ Diagrammes
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-_**_Principes orienté-objet : définir, instancier et utiliser._**_
+`Principes orienté-objet :`
 class Carte:
     def _init_(self, id: int, question: str, reponse: str, niveau: int = 1, image=None):
         self.id = id
@@ -180,7 +180,6 @@ class FlashCards:
     def demarrer(self):
         """Revient au début de la liste des cartes."""
         self.index = 0
-_→ Ajouter le lien GitHub correspondant._
 
 
 ### 4. Séance 2 — @property
