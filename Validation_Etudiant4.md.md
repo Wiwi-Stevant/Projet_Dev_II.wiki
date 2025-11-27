@@ -73,8 +73,8 @@ _@property : utilisation des getters et setters._
 
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
-
-_→ Ajouter le lien GitHub correspondant._
+stoquage des données dans des JSON
+la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre
 
 
 ### 6. Séance 2 — Exception
