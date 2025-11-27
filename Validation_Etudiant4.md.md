@@ -61,8 +61,9 @@ Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 _Principes orienté-objet : définir, instancier et utiliser._
+J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fichier)
 
-_→ Ajouter le lien GitHub correspondant._
+[Lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
 
 ### 4. Séance 2 — @property
