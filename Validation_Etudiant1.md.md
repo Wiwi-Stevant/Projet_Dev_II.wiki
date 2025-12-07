@@ -208,14 +208,13 @@ class FlashCards:
 ### 4. Séance 2 — @property
 _@property : utilisation des getters et setters._
 
-_→ Ajouter le lien GitHub correspondant._
+[utilisation des getters et setters](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/4572ff26808c5cb2a3c4f64005217ca896663766)
 
 
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
-_→ Ajouter le lien GitHub correspondant._
-
+[Utilisation des Containers](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6f7f62a1c12834234f0696f79fcb1e6a86a984cf)
 
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
