@@ -1,4 +1,4 @@
-# Validation individuelle
+[text](url)# Validation individuelle
 
 ***
 
@@ -210,7 +210,7 @@ _@property : utilisation des getters et setters._
 
 _→ Ajouter le lien GitHub correspondant._
 
-
+6f7f62a1c12834234f0696f79fcb1e6a86a984cf
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
