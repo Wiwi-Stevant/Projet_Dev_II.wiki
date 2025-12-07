@@ -220,7 +220,7 @@ _→ Ajouter le lien GitHub correspondant._
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
-_→ Ajouter le lien GitHub correspondant._
+[utilisation des exceptions pour gérer les erreurs](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/cd20193d55f65e762c4dcab34f124bba6cf56a10)
 
 
 ### 7. Séance 2 — Avancé
