@@ -80,7 +80,7 @@ la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/c
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
-_→ Ajouter le lien GitHub correspondant._
+[lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/a1de72defa15388836d329fe76ca0a5bd2ad5e82)
 
 
 ### 7. Séance 2 — Avancé
