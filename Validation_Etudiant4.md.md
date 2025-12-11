@@ -109,13 +109,13 @@ _→ Ajouter le lien GitHub correspondant._
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_
 
-_* en pratique_
-_* dans l’organisation_
+_* je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe.
+_* Nous nous consertions emsembles pour les taches a effectuer. Mis a part cela je me suis occupé de créé le repository sur GitHub.
 
 ### 10. Séance 3 — Git
 _Expliquer votre usage de Git :_
 
-* _format de noms de commits_
+* _Avant le cours sur les commit je donnais des noms en expliquant vaguement ce que je faisais, et apres je me suis mis a fait des nom bref mais suffisamment précis tout en utilisant les bonnes pratiques_
 * _nombre de commits_
 * _utilisation de branches_
 * _autres éléments pertinents_
@@ -130,7 +130,7 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
 * _Concepts avancés bien utilisés_
 * _Réalisation particulièrement intéressante → ajouter lien GitHub_
 * _Explications claires et structurées_
-* _Description sous forme de User Story_
+* _Nous avons fait des user Story ensemble pour le cahiere des charges._
 _### Exemples supplémentaires possibles :_
 * _Application communiquant via des sockets_
 * _Application exploitant une base de données_
