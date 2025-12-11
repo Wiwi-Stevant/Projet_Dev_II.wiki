@@ -140,6 +140,9 @@ _Expliquer votre apport dans le projet :_
 _* en pratique_
 _* dans l’organisation_
 
+J'ai créé les fonctions supprimer_carte et modifier_carte dans le fichier chapitre.py
+[Voici le lien vers mon commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/8a2fd037a1a377049aa25b4537fab32b13d29c18)
+
 ### 10. Séance 3 — Git
 _Expliquer votre usage de Git :_
 
