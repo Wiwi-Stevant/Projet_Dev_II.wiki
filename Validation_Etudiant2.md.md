@@ -90,7 +90,7 @@ Voici mon diagramme personnel:
 ### 3. Séance 1 — Base OO
 _Principes orienté-objet : définir, instancier et utiliser._
 
-_→ Ajouter le lien GitHub correspondant._
+[Lien vers mon MVP avec une class Carte](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6075e8dd2dc083d2c91c4f460ebc390587882234)
 
 
 ### 4. Séance 2 — @property
