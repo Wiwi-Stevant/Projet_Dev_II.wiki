@@ -48,18 +48,21 @@ Voici mon diagramme :
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
+[Les bases en OO](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
 _Principes orienté-objet : définir, instancier et utiliser._
 
 _→ Ajouter le lien GitHub correspondant._
 
 
 ### 4. Séance 2 — @property
+[utilisations de property](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
 _@property : utilisation des getters et setters._
 
 _→ Ajouter le lien GitHub correspondant._
 
 
 ### 5. Séance 2 — Containers
+[utilisations de listes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/570783bcc9673795fc95e1772086bb25e1925caf)
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
 _→ Ajouter le lien GitHub correspondant._
