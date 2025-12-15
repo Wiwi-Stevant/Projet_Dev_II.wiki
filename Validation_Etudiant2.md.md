@@ -141,18 +141,18 @@ _* en pratique_
 _* dans l’organisation_
 
 J'ai créé les fonctions supprimer_carte et modifier_carte dans le fichier chapitre.py
-*[Voici le lien vers mon commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/8a2fd037a1a377049aa25b4537fab32b13d29c18)
+[Voici le lien vers mon commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/8a2fd037a1a377049aa25b4537fab32b13d29c18)
 
 J'ai également corrigé l'orthographe des différents fichiers et supprimé les quelques fonctions ou parties de fonctions inutiles.
-*[Main](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/342ae9e02447c2380025219ea0281e2226a67ab2)
-*[Carte](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/652f61e9392b83f839133ffbee834feeeca3bd77)
-*[Suppression mvp dans le main](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/18a081a63edad1dcdf2b1d90bcc52005526381c0)
-*[Chapitre](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/64a8e3bd1ad8a4fff73a935946e03ae70528301a)
-*[FlashCard](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/5900cf46f8e23f455520d08bcb0b82225a294528)
-*[Interface](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48d568b9444b076e0128fcd618f1e17091fa2361)
-*[Quiz](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/9582454c500347acdd9d5b33dfa581f01e3e602d)
-*[Test utilitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/82ec0096a9a99fa3b339d948cd02834ef0abe397)
-*[TestMain](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/a1f3d94d77b7a879b3a10526224478393d8dabb0)
+[Main](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/342ae9e02447c2380025219ea0281e2226a67ab2)
+[Carte](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/652f61e9392b83f839133ffbee834feeeca3bd77)
+[Suppression mvp dans le main](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/18a081a63edad1dcdf2b1d90bcc52005526381c0)
+[Chapitre](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/64a8e3bd1ad8a4fff73a935946e03ae70528301a)
+[FlashCard](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/5900cf46f8e23f455520d08bcb0b82225a294528)
+[Interface](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48d568b9444b076e0128fcd618f1e17091fa2361)
+[Quiz](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/9582454c500347acdd9d5b33dfa581f01e3e602d)
+[Test utilitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/82ec0096a9a99fa3b339d948cd02834ef0abe397)
+[TestMain](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/a1f3d94d77b7a879b3a10526224478393d8dabb0)
 
 J'ai aussi réglé un problème de conflits et de rollback
 [Voici le premier lien](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/bfefd214d432e38ea5072564a7d2fe03e3822c8c)
