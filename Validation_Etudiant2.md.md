@@ -96,7 +96,7 @@ _Principes orienté-objet : définir, instancier et utiliser._
 ### 4. Séance 2 — @property
 _@property : utilisation des getters et setters._
 
-_→ Ajouter le lien GitHub correspondant._
+[Lien](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6c5e8bf72a982d2445c0a014edd59105edeba0be)
 
 
 ### 5. Séance 2 — Containers
