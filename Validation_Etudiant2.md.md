@@ -120,7 +120,8 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 * _générateurs (hors property)_
 * _décorateurs_
 
-    _→ Ajouter trois liens GitHub correspondant._
+J'ai créé un compteur de carte utilisant un générateur dans le chapitre.py et étant réutilisé dans le main.py
+[Lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/475b172bf913b525321650deed7e9fc984d8d433)
 
 ***
 
