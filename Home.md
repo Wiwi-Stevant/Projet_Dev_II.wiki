@@ -55,12 +55,14 @@
 > (+) Un MVP a été réalisé.
 
 **3.4 Interface console**
+[Lien vers le fichier main](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
 
 **3.5 Cohérence**
 > (+) Le code correspond aux diagrammes de classes.
 
 **3.6 Interface GUI**
+[Lien vers le fichier mainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py)
 > (+++) Programme Python interactif avec interface graphique claire et ergonomique.
 
 **3.7 Fichiers**
@@ -89,4 +91,4 @@
 8. Évaluation
 
 ***
-_Dernière mise à jour : [22/11/2025]_
+_Dernière mise à jour : [17/12/2025]_
