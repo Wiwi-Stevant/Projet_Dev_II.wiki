@@ -102,7 +102,7 @@ _@property : utilisation des getters et setters._
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
-_→ Ajouter le lien GitHub correspondant._
+[ajout d'un tuple afin de retourner le niveau actuel](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/cb656b52d66d55b22f3b2d9988d646f475560d7c)
 
 
 ### 6. Séance 2 — Exception
