@@ -164,13 +164,15 @@ _Expliquer votre usage de Git :_
 
 * _format de noms de commits_
 
-J'ai essayer d'être le plus clair possible dans mes noms de commits afin que l'on sache à quoi s'attendre.
+=>J'ai essayer d'être le plus clair possible dans mes noms de commits afin que l'on sache à quoi s'attendre.
 <img width="1760" height="645" alt="image" src="https://github.com/user-attachments/assets/6a46f1b5-f4d8-4aaa-868c-adc346c71473" />
 <img width="1764" height="1188" alt="image" src="https://github.com/user-attachments/assets/a49a61ef-0ad9-4b6e-afe4-702c463cad82" />
 
 * _nombre de commits_ 
+
 => J'ai fais 17 commits. Dont plusieurs petits, mais lorsque j'avais voulu push et commit toutes mes modifications apportées, j'ai rencontré un problème. J'ai donc du commit fichier par fichier
 * _utilisation de branches_
+
 => Avec mon groupe, nous avons principalement utilisé la branche main.
 * _autres éléments pertinents_
 
