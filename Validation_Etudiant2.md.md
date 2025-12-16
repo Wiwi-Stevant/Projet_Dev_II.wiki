@@ -165,7 +165,7 @@ _Expliquer votre usage de Git :_
 * _format de noms de commits_
 
 =>J'ai essayer d'être le plus clair possible dans mes noms de commits afin que l'on sache à quoi s'attendre.
-<img width="1760" height="645" alt="image" src="https://github.com/user-attachments/assets/6a46f1b5-f4d8-4aaa-868c-adc346c71473" />
+<img width="1771" height="706" alt="image" src="https://github.com/user-attachments/assets/c6d8f17a-c9bc-4fd0-9179-d06fa1eabe8f" />
 <img width="1764" height="1188" alt="image" src="https://github.com/user-attachments/assets/a49a61ef-0ad9-4b6e-afe4-702c463cad82" />
 
 * _nombre de commits_ 
