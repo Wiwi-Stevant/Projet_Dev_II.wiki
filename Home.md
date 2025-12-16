@@ -16,7 +16,7 @@
 ## Validations individuelles
 * [Validation Étudiant 1 – FOFANA Oumou](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant1.md)
 * [Validation Étudiant 2 – KAWALKOUSKY Anthony](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant2.md)
-* [Validation Étudiant 3 – LELIEVRE Léo](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant3.md)
+* [Validation Étudiant 3 – LELIEVRE Léo](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_LELIEVRE_Leo.md)
 * [Validation Étudiant 4 – STEVANT William](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Validation_Etudiant4.md)
 
 ***
