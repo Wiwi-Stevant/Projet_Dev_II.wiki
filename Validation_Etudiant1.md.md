@@ -167,7 +167,7 @@ j'ai utilisé un format clair et cohérent pour les messages de commit afin de f
 
 * `_nombre de commits_ `:  19 
 
-je ne faisais pas  des commits réguliers a chaque fois que je modifie une partie ,je faisais des gros commits après le bon fonctionnement en une fois la plus part .
+je ne faisais pas  des commits réguliers à chaque fois que je modifie une partie ,je faisais des gros commits après le bon fonctionnement en une fois la plus part .
 
 * _utilisation de branches_
 * _autres éléments pertinents_
