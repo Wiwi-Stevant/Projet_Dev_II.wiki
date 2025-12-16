@@ -1,4 +1,4 @@
-[text](url)# Validation individuelle
+[text](url)[text](url)# Validation individuelle
 
 ***
 
@@ -135,24 +135,18 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 
 
 ### 7. Séance 2 — Avancé
-_Utilisation d’au moins trois fonctionnalités parmi :_
 
-* _expressions régulières_
-* _filtres et maps_
-* _fonctions lambda_
-* _générateurs (hors property)_
-* _décorateurs_
+* [_filtres et lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/7ea2c32d90aee130fd3071f349e960572f16abab)
+* [maps et lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/ab2d2ac9d420fa12d67f6adfe5626808e26fc966)
+* [_générateurs ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6dbe1e24bd212d4fb290f8e5c4e5c91f6cf5fc58)
 
-    _→ Ajouter trois liens GitHub correspondant._
 
 ***
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-_Deux spécifications bien rédigées._
-_Deux tests unitaires pertinents._
 
-_→ Ajouter le lien GitHub correspondant._
+[_Deux spécifications et Deux tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/d1501d5cfaade3c3dd6a1d1a6668e229ea457063)
 
 ***
 
