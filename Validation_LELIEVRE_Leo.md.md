@@ -55,7 +55,7 @@ _→ Ajouter le lien GitHub correspondant._
 
 
 ### 4. Séance 2 — @property
-[utilisations de property](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
+[utilisations de property et de setter](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
 _@property : utilisation des getters et setters._
 
 _→ Ajouter le lien GitHub correspondant._
