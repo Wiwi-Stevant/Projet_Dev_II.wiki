@@ -152,16 +152,23 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
-_Expliquer votre apport dans le projet :_
 
-_* en pratique_
-_* dans l’organisation_
+`Mon apport dans le projet :`
 
+J’ai initialement créé les premières classes du projet, qui ont ensuite été modifiées et améliorées en équipe. Par la suite, je me suis principalement occupé de la classe FlashCards, en assurant sa conception et son intégration. J’ai également pris en charge une partie du fichier main, en particulier la gestion du lancement du jeu de flashcards.Et j’ai ajouté la fonctionnalité permettant d’associer une image à chaque carte, ce qui rend l’interface plus vivante et interactive. Nous nous sommes concertés pour répartir les tâches de manière efficace.
+_
 ### 10. Séance 3 — Git
+
 _Expliquer votre usage de Git :_
 
-* _format de noms de commits_
-* _nombre de commits_
+* `_format de noms de commits_ `: 
+
+j'ai utilisé un format clair et cohérent pour les messages de commit afin de faciliter la lecture et la compréhension de des modifications. pour les commits je commence par un verbe  (exemple : Ajouter, Modifier, Corriger, Supprimer), suivi d’une courte description qui explique le changement apporté.
+
+* `_nombre de commits_ `:  19 
+
+je ne faisais pas  des commits réguliers a chaque fois que je modifie une partie ,je faisais des gros commits après le bon fonctionnement en une fois la plus part .
+
 * _utilisation de branches_
 * _autres éléments pertinents_
 
