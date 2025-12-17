@@ -69,6 +69,7 @@ _→ Ajouter le lien GitHub correspondant._
 
 
 ### 6. Séance 2 — Exception
+[Exception](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6a93f4f27f11cc2ed7bb9c0272e9507a57664a77)
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
 _→ Ajouter le lien GitHub correspondant._
@@ -77,11 +78,11 @@ _→ Ajouter le lien GitHub correspondant._
 ### 7. Séance 2 — Avancé
 _Utilisation d’au moins trois fonctionnalités parmi :_
 
-* _expressions régulières_
-* _filtres et maps_
-* _fonctions lambda_
+* [regex](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a)_expressions régulières_
+* _filtres et maps_  
+*[fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7) _fonctions lambda_
 * _générateurs (hors property)_
-* _décorateurs_
+*[staticmethod](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6) _décorateurs_
 
     _→ Ajouter trois liens GitHub correspondant._
 
