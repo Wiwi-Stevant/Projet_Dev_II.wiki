@@ -48,7 +48,7 @@ Voici mon diagramme :
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-[Les bases en OO](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
+[Les bases en OO](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/8f2d88a49fb56e3e557c3a4ed28bafcc2bdbf94b)
 _Principes orienté-objet : définir, instancier et utiliser._
 
 _→ Ajouter le lien GitHub correspondant._
