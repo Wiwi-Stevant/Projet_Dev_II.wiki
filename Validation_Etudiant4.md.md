@@ -76,9 +76,35 @@ _Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 stoquage des données dans des JSON  
 la fonction sauvegarder_cartes modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
 ```py
+# ----------- dans la class Chapitres -------------
+
+def sauvegarder_cartes(self):  # On sauvegarde les cartes dans le json
+    data_cartes = [carte.jsonification() for carte in self.cartes.values()]
+    fichier_path = self._get_data_path()
+    with open(fichier_path, 'w', encoding='utf-8') as f:
+        json.dump(data_cartes, f, ensure_ascii=False, indent=4)
+    print(f"chapitre {self.nom} sauvgardé dans {fichier_path}.")
+
+# ------------dans la class Cartes ------------------
+
+def jsonification(self): # on met la carte en json pour la sauvgarde
+    return {
+        "id": self.id,
+        "reponse": self.reponse,
+        "question": self.question,
+        "img": self.img,
+        "niveau": self.niveau
+    }
+```
+
+### 6. Séance 2 — Exception
+_Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
+
+dans ma fonction charger carte, j'ai fait une exception pour voir si le fichier json que nous cherchons existe bien.
+```py
 def charger_cartes(self):# On récupère les cartes depuis le json
     fichier_path = self._get_data_path() 
-    if os.path.exists(fichier_path):
+    try :
         with open(fichier_path, 'r', encoding='utf-8') as f:
             data = json.load(f)
             if isinstance(data, list):
@@ -92,35 +118,18 @@ def charger_cartes(self):# On récupère les cartes depuis le json
                     )
                     self.cartes[carte.id] = carte
                     self.idCarte = max(self.idCarte, carte.id + 1)
-    else:
+    except FileNotFoundError:
         print("Le Chapitre n'existe pas encore.")
 ```
-
-### 6. Séance 2 — Exception
-_Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
-
-[lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/a1de72defa15388836d329fe76ca0a5bd2ad5e82)
-
 
 ### 7. Séance 2 — Avancé
 _Utilisation d’au moins trois fonctionnalités parmi :_
 
-* _expressions régulières_
-* _filtres et maps_
-* _fonctions lambda_
-* _générateurs (hors property)_
-* _décorateurs_
-
-    _→ Ajouter trois liens GitHub correspondant._
-
+Aucun
 ***
-
 ## Valider le code produit
-### 8. Séance 3 — Spécifications et tests unitaires
-_Deux spécifications bien rédigées._
-_Deux tests unitaires pertinents._
-
-_→ Ajouter le lien GitHub correspondant._
+### 8. Séance 3 — Spécifications et tests unitaires  
+Aucun
 
 ***
 
@@ -128,14 +137,14 @@ _→ Ajouter le lien GitHub correspondant._
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_
 
-_* je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe.
-_* Nous nous consertions emsembles pour les taches a effectuer. Mis a part cela je me suis occupé de créé le repository sur GitHub.
+* je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe a l'aide des import.  
+* Je me suis occupé de créé le repository sur GitHub et de la partie projet.
 
 ### 10. Séance 3 — Git
 _Expliquer votre usage de Git :_
 
 * _Avant le cours sur les commit je donnais des noms en expliquant vaguement ce que je faisais, et apres je me suis mis a fait des nom bref mais suffisamment précis tout en utilisant les bonnes pratiques_
-* _nombre de commits_ : 52
+* _nombre de commits_ : 53
 * _utilisation de branches_ : non
 * _autres éléments pertinents_ : 
   * création du repository, 
@@ -157,21 +166,15 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
   * séparation des class du MVP [voir le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
 * _Réalisation particulièrement intéressante → ajouter lien GitHub_
+  * j'ai créé une fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) qui me permet de remplir / créé des fichier Json
 * _Explications claires et structurées_
-* _Nous avons fait des user Story ensemble pour le cahiere des charges._
-_### Exemples supplémentaires possibles :_
-* _Application communiquant via des sockets_
-* _Application exploitant une base de données_
-* _Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones_
-* _Programmation concurrente_
-* _Packaging complet d’une application (exécutable autonome)_
-* _Mise en place d’un système de logs adéquat_
-* _Workflow collaboratif Git (branches parallèles)_
-* _Automatisation d’étapes DevOps (CI/CD)_
-* _Pipeline avec GitHub Actions_
-* _Script automatisant des tâches système_
-* _..._
+  * _Nous avons fait des user Story ensemble pour le cahiere des charges._
 
+_### Exemples supplémentaires possibles :_
+* _Application exploitant une base de données_
+  * notre client nous demandais de faire un program fonctionnant en hors ligne donc j'ai créé [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) pour sauvrarder les donner que les utilisateur on entré.
+* _Packaging complet d’une application (exécutable autonome)_
+  * nous avons fait 2 fichier principal pour lancer le projet. un fichier `main.py` pour l'affichage console et le fichier `mainGUI.py` pour lancer le gui.
 ***
 
 _Dernière mise à jour : [17/12/2025]_
