@@ -66,6 +66,34 @@
 > (+++) Programme Python interactif avec interface graphique claire et ergonomique.
 
 **3.7 Fichiers**
+nous avons séparé le projet en plusieur fichier. voici l'architecture des fichier du projet.
+```py
+|- data
+   |- fichier de sauvgarde des chapitre 
+|- images
+   |- fichier de stockage des images des cartes 
+|- img
+   |- fichier de stockage des images pour le GUI
+|- modules
+   |- carte.py
+   |- chapitre.py
+   |- flashcard.py
+   |- interface.py
+   |- quiz.py
+|- MVP
+   |- mvpLeo.py (main)
+   |- mvpCarte.py
+   |- mvpChapitre.py
+   |- mvpFlashcard.py
+   |- mvpQuiz.py
+|- test
+   |- unitaire.py
+   |- testMain.py
+main.py
+mainGUI.py
+README.md
+```
+
 > (++) Manipulation de fichiers.
 
 **3.8 Qualité**
