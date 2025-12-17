@@ -78,11 +78,11 @@ _→ Ajouter le lien GitHub correspondant._
 ### 7. Séance 2 — Avancé
 _Utilisation d’au moins trois fonctionnalités parmi :_
 
-* [regex](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a)_expressions régulières_
-* _filtres et maps_  
-*[fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7) _fonctions lambda_
+* [regex](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a) _expressions régulières_
+* _filtres et maps_
+* [fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7) _fonctions lambda_
 * _générateurs (hors property)_
-*[staticmethod](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6) _décorateurs_
+* [staticmethod](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6) _décorateurs_
 
     _→ Ajouter trois liens GitHub correspondant._
 
@@ -90,6 +90,7 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
+[tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/285e6d06e7fd4cb2980bd471a01ff5c5196abfae)  
 _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
 
@@ -99,7 +100,8 @@ _→ Ajouter le lien GitHub correspondant._
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
-_Expliquer votre apport dans le projet :_
+_Expliquer votre apport dans le projet :_  
+Je me suis occupé principalement de la classe Quiz et de ses tests unitaires, j'ai fait la grosse partie du MVP et j'ai fait aidé dans la conception de l'interface graphique. Nous nous concertions pour répartir les tâches.
 
 _* en pratique_
 _* dans l’organisation_
@@ -107,9 +109,12 @@ _* dans l’organisation_
 ### 10. Séance 3 — Git
 _Expliquer votre usage de Git :_
 
-* _format de noms de commits_
-* _nombre de commits_
-* _utilisation de branches_
+* _format de noms de commits_  
+J'utilise d'abord un mot clé pour dire dans quel fichier j'ai travaillé(Quiz, testUnit, GUI/IG, ...). Ensuite je met une description brève de ce qui a été fait
+* _nombre de commits_ : 18  
+au début je ne faisais que des gros commit quand j'avais fini d'implémenter ce que je voulais pendant ma session de travail, ensuite j'ai commencé a faire des plus petits commits pour pouvoir voir l'avancée de manière plus précise.
+* _utilisation de branches_  
+Nous avons préféré rester dans la branche main pour ne pas rencontrer de problèmes
 * _autres éléments pertinents_
 
 ***
@@ -138,4 +143,4 @@ _### Exemples supplémentaires possibles :_
 
 ***
 
-_Dernière mise à jour : [31/10/2025]_
+_Dernière mise à jour : [17/12/2025]_
