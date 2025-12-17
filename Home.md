@@ -65,7 +65,7 @@
 [Lien vers le fichier mainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py)
 > (+++) Programme Python interactif avec interface graphique claire et ergonomique.
 
-**3.7 Fichiers**
+**3.7 Fichiers**  
 nous avons séparé le projet en plusieur fichier. voici l'architecture des fichier du projet.
 ```py
 |- data
