@@ -116,18 +116,27 @@ _* Nous nous consertions emsembles pour les taches a effectuer. Mis a part cela 
 _Expliquer votre usage de Git :_
 
 * _Avant le cours sur les commit je donnais des noms en expliquant vaguement ce que je faisais, et apres je me suis mis a fait des nom bref mais suffisamment précis tout en utilisant les bonnes pratiques_
-* _nombre de commits_
-* _utilisation de branches_
-* _autres éléments pertinents_
+* _nombre de commits_ : 52
+* _utilisation de branches_ : non
+* _autres éléments pertinents_ : 
+  * création du repository, 
+  * Utilisation de la partie projet du GitHub
 
 ***
 
 ## Bonus
 _Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
 
-* _Quantité de travail exceptionnelle_
 * _Qualité du travail remarquable_
+  * 52 commit, 
+  * création de la class [Cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/modules/carte.py)
+  * création en grande partie de la class [Chapitres](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/modules/chapitre.py)
+  * création nen grande partie du [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
+
 * _Concepts avancés bien utilisés_
+  * séparation des differentes class en different fichier et utilisation d'import pour pouvoir utilisé ses class
+  * séparation des class du MVP [voir le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
+
 * _Réalisation particulièrement intéressante → ajouter lien GitHub_
 * _Explications claires et structurées_
 * _Nous avons fait des user Story ensemble pour le cahiere des charges._
@@ -146,4 +155,4 @@ _### Exemples supplémentaires possibles :_
 
 ***
 
-_Dernière mise à jour : [31/10/2025]_
+_Dernière mise à jour : [17/12/2025]_
