@@ -54,28 +54,47 @@ Nous avons tous créé un cahier des charges différents pour ensuite mettre en 
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
-### 2. Séance 1 — Diagramme UML
+### 2. Séance 1 — Diagramme UML  
 Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en créé un ensemble.
 <img width="633" height="620" alt="Screenshot 2025-11-13 121748" src="https://github.com/user-attachments/assets/297b5afb-36fe-4245-8fac-6d54ff9d2de4" />
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-_Principes orienté-objet : définir, instancier et utiliser._
+_Principes orienté-objet : définir, instancier et utiliser._  
 J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fichier)
 
 [Lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
 
 ### 4. Séance 2 — @property
-_@property : utilisation des getters et setters._
+_@property : utilisation des getters et setters._  
 
 [utilisation de setteur pour modifier le niveau de connaissance d'une carte](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2)
 
 ### 5. Séance 2 — Containers
-_Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
-stoquage des données dans des JSON
-la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre
-
+_Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._  
+stoquage des données dans des JSON  
+la fonction sauvegarder_cartes modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
+```py
+def charger_cartes(self):# On récupère les cartes depuis le json
+    fichier_path = self._get_data_path() 
+    if os.path.exists(fichier_path):
+        with open(fichier_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+            if isinstance(data, list):
+                for carte_data in data:
+                    carte = Cartes(
+                        carte_data['id'],
+                        carte_data['question'],
+                        carte_data['reponse'],
+                        carte_data.get('img', ""),
+                        carte_data.get('niveau', 4)
+                    )
+                    self.cartes[carte.id] = carte
+                    self.idCarte = max(self.idCarte, carte.id + 1)
+    else:
+        print("Le Chapitre n'existe pas encore.")
+```
 
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
