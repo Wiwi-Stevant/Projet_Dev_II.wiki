@@ -11,7 +11,7 @@ STEVANT William
 ### 1. Séance 1 — Cahier des charges
 Nous avons tous créé un cahier des charges différents pour ensuite mettre en commun en en créant un qui regroupe le meilleur de chacun.
 **Voci mon cahier des charges original**
-```
+```md
 # Cahier des charges
 ## Demande de Mr. Jean-Révise - 30 octobre 2025
 
