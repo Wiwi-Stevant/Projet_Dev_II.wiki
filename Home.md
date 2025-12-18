@@ -10,7 +10,8 @@
 * Étudiant 4 — STEVANT William
 
 ### Sujet du groupe
-> Créé un programme pour créé des flash card et les étudier
+Jean-Révise est un étudiant passionné d’histoire qui a du mal à s’organiser.  
+Afin de l’aider, nous avons conçu une application simple, agréable et utilisable hors ligne, qui lui permet de créer ses propres flashcards. En complément, le programme propose des quiz interactifs pour s’entraîner et renforcer la mémorisation de ses cartes.
 
 ***
 ## Validations individuelles
@@ -32,14 +33,19 @@
 ***
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 **2.1 Diagrammes de classes**
+Nous avons chacun réalisé un UML distinct, puis nous avons fusionné nos travaux afin d’obtenir un diagramme final intégrant les caractéristiques de chacun. Voici le résultat UML de notre groupe.
 * [Voir UML](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.1-Diagrammes-de-classes)
 > (++) Les diagrammes UML sont corrects et répondent au besoin.
 
 **2.2 EPIC / User stories**
+Pour mieux cerner les besoins de notre projet, nous avons élaboré des EPIC stories en complément du cahier des charges.
 * [Voir les Epic / User stories](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.2-EPIC---User-stories)
 > (+) L’application est découpée en EPIC et User Stories.
 
 **2.3 Application obtenue**
+Nous avons réalisé deux fichiers distincts pour lancer le projet :
+* [Main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py) : permet d’exécuter le programme en version console.
+* [MainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py) : permet d’exécuter le programme avec une interface graphique utilisateur.
 > (+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).
 
 ***
