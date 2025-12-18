@@ -11,45 +11,46 @@ STEVANT William
 ### 1. Séance 1 — Cahier des charges
 Nous avons tous créé un cahier des charges différents pour ensuite mettre en commun en en créant un qui regroupe le meilleur de chacun.
 **Voci mon cahier des charges original**
-> # Cahier des charges
-> ## Demande de Mr. Jean-Révise - 30 octobre 2025
+```
+# Cahier des charges
+## Demande de Mr. Jean-Révise - 30 octobre 2025
 
-> ### 1. Contexte et définition du problème
-> Mr. Jean-Révise en a marre de se faire des petites fiches sur des feuilles de papier pour réviser. Il souhaiterait donc que nous lui faisons un programme qui lui permettrais de pouvoir faire ses petites fiches et de les réviser.
-> ### 2. Objectifs du projet
-> Notre projet est de créer une app permettant de faire nos propre flash card et y intégrer un système de test pour tester ses connaissances.
-> ### 3. Périmètre et limites
-> Faire le tout en python et y ajouter une interface graphique pour rendre le tout plus accessible.
-> ### 4. Fonctionnalités attendues
-> *	Création de flash card 
-> *	Pouvoir révisé sur les cartes déjà existante 
-> *	Faire un quizz qui utilise les flash card 
-> *	Affichage du score
-> *	Sauvegardé dans un fichier (pour le pas utiliser de DB et pouvoir rester sans connexion)
-> *	Mise en place d’un mode sombre et un mode lumineux 
-> ### 5. Contraintes techniques et autres
-> En mode hors connexion
-> ### 6. Données, stockage et intégration
-> Nous n’utiliserons pas de DB donc nous allons stocker les données dans un fichier externe. Au démarrage du programme, il ira chercher les données dans se fichier puis et quand nous modifierons les données (ajout/ suppression/ modification) le programme s’occupera de faire les modifications dans le fichier aussi.
-> Les informations seront stockées en JSON.
-> ### 7. Livrables et échéances
-> [Voir l’Excel](https://ephec.sharepoint.com/:x:/r/sites/Etudiants-DevII-Python-2025/_layouts/15/Doc.aspx?sourcedoc=%7B840DAEFC-8D69-4550-B5D7-740382DE6AFD%7D&file=Projet-Evaluation.xlsx&action=default&mobileredirect=true)
+### 1. Contexte et définition du problème
+Mr. Jean-Révise en a marre de se faire des petites fiches sur des feuilles de papier pour réviser. Il souhaiterait donc que nous lui faisons un programme qui lui permettrais de pouvoir faire ses petites fiches et de les réviser.
+### 2. Objectifs du projet
+Notre projet est de créer une app permettant de faire nos propre flash card et y intégrer un système de test pour tester ses connaissances.
+### 3. Périmètre et limites
+Faire le tout en python et y ajouter une interface graphique pour rendre le tout plus accessible.
+### 4. Fonctionnalités attendues
+*	Création de flash card 
+*	Pouvoir révisé sur les cartes déjà existante 
+*	Faire un quizz qui utilise les flash card 
+*	Affichage du score
+*	Sauvegardé dans un fichier (pour le pas utiliser de DB et pouvoir rester sans connexion)
+*	Mise en place d’un mode sombre et un mode lumineux 
+### 5. Contraintes techniques et autres
+En mode hors connexion
+### 6. Données, stockage et intégration
+Nous n’utiliserons pas de DB donc nous allons stocker les données dans un fichier externe. Au démarrage du programme, il ira chercher les données dans se fichier puis et quand nous modifierons les données (ajout/ suppression/ modification) le programme s’occupera de faire les modifications dans le fichier aussi.
+Les informations seront stockées en JSON.
+### 7. Livrables et échéances
+[Voir l’Excel](https://ephec.sharepoint.com/:x:/r/sites/Etudiants-DevII-Python-2025/_layouts/15/Doc.aspx?sourcedoc=%7B840DAEFC-8D69-4550-B5D7-740382DE6AFD%7D&file=Projet-Evaluation.xlsx&action=default&mobileredirect=true)
 
-> ### 8. Critères de validation / acceptation
-> * Possibilité de rajouter/ supprimer/ modifier les cartes
-> * Utilisation de carte dans le quizz
-> * Afficher ses points après un quizz
-> * Sauvegarde des cartes en mode hors ligne
-> * Affichage hors console (interface graphique (belle si possible))
-> * Aucun bug
-> ### 9. Ressources et responsabilités
-> Gestion du GIT :
-> Designe de l’app :
-> Gestion de sauvegarde :
-> Corp du code :
-> Fonctionnalités supplémentaires :
-> ### 10. Annexes
-
+### 8. Critères de validation / acceptation
+* Possibilité de rajouter/ supprimer/ modifier les cartes
+* Utilisation de carte dans le quizz
+* Afficher ses points après un quizz
+* Sauvegarde des cartes en mode hors ligne
+* Affichage hors console (interface graphique (belle si possible))
+* Aucun bug
+### 9. Ressources et responsabilités
+Gestion du GIT :
+Designe de l’app :
+Gestion de sauvegarde :
+Corp du code :
+Fonctionnalités supplémentaires :
+### 10. Annexes
+```
 
 ***
 
