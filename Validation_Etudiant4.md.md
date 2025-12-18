@@ -170,7 +170,7 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
 * _Explications claires et structurées_
   * _Nous avons fait des user Story ensemble pour le cahiere des charges._
 
-_### Exemples supplémentaires possibles :_
+### _Exemples supplémentaires possibles :_
 * _Application exploitant une base de données_
   * notre client nous demandais de faire un program fonctionnant en hors ligne donc j'ai créé [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) pour sauvrarder les donner que les utilisateur on entré.
 * _Packaging complet d’une application (exécutable autonome)_
