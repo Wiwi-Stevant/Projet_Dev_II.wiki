@@ -47,15 +47,26 @@ Voici mon diagramme :
 
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
-### 3. Séance 1 — Base OO
+### 3. Séance 1 — Base OO 
 [Les bases en OO](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/8f2d88a49fb56e3e557c3a4ed28bafcc2bdbf94b)
+ ```
+Cette classe permet de tirer une carte aléatoire parmi un chapitre choisis, afficher la question et la réponse  
+de la carte et de dire si on connait ou non la carte : ligne 98 à 125  
+Instanciation de la classe : ligne 136  
+Utilisation de la classe avec la méthode jouer : ligne 137  
+```
+  
 _Principes orienté-objet : définir, instancier et utiliser._
 
 _→ Ajouter le lien GitHub correspondant._
 
 
 ### 4. Séance 2 — @property
-[utilisations de property et de setter](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
+[utilisations de getter et de setter](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/45e0a144127a9358731135bd08113f58b83218f5)
+```
+le getter de la question d'une carte : ligne 14 à 16  
+le setter de la question d'une carte : ligne 18 à 20  
+```
 _@property : utilisation des getters et setters._
 
 _→ Ajouter le lien GitHub correspondant._
@@ -63,6 +74,10 @@ _→ Ajouter le lien GitHub correspondant._
 
 ### 5. Séance 2 — Containers
 [utilisations de listes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/570783bcc9673795fc95e1772086bb25e1925caf)
+```
+Ici la liste poids permet de stocker le poids (l'importance) de chaque carte en fonction de son niveau
+Ligne 73 à 76
+```
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
 _→ Ajouter le lien GitHub correspondant._
@@ -76,13 +91,28 @@ _→ Ajouter le lien GitHub correspondant._
 
 
 ### 7. Séance 2 — Avancé
+[expression régulière](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a)  
+[fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7)  
+[décorateur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6)  
+```
+* Ici pour l'expression régulière j'ai utilisé du regex qui permet de limiter les caractères utilisables par l'utilisateur  
+  aux lettres minuscules, majuscules, accentuées , chiffres et espaces.
+  Création de l'expression regex : ligne 26  
+  utilisation pour limiter l'input de l'utilisateur : ligne 33 à 36
+
+* La fonction lambda permet de limiter le niveau d'une carte entre 0 et 10
+  création de la fonction : ligne 2
+  utilisation de la fonction lambda : ligne 14
+
+* Le décorateur que j'ai utilisé est @staticmethod car ma méthode ne dépend pas de la classe 
+```
 _Utilisation d’au moins trois fonctionnalités parmi :_
 
-* [regex](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a) _expressions régulières_
+*  _expressions régulières_
 * _filtres et maps_
-* [fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7) _fonctions lambda_
+*  _fonctions lambda_
 * _générateurs (hors property)_
-* [staticmethod](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6) _décorateurs_
+* _décorateurs_
 
     _→ Ajouter trois liens GitHub correspondant._
 
@@ -91,6 +121,9 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
 [tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/285e6d06e7fd4cb2980bd471a01ff5c5196abfae)  
+```
+
+```
 _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
 
