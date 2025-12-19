@@ -95,8 +95,8 @@ _→ Ajouter le lien GitHub correspondant._
 [fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7)  
 [décorateur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6)  
 ```
-* Ici pour l'expression régulière j'ai utilisé du regex qui permet de limiter les caractères utilisables par l'utilisateur  
-  aux lettres minuscules, majuscules, accentuées , chiffres et espaces.
+* Ici pour l'expression régulière j'ai utilisé du regex qui permet de limiter les caractères  
+  utilisables par l'utilisateur aux lettres minuscules, majuscules, accentuées , chiffres et espaces.
   Création de l'expression regex : ligne 26  
   utilisation pour limiter l'input de l'utilisateur : ligne 33 à 36
 
@@ -176,4 +176,4 @@ _### Exemples supplémentaires possibles :_
 
 ***
 
-_Dernière mise à jour : [17/12/2025]_
+_Dernière mise à jour : [19/12/2025]_
