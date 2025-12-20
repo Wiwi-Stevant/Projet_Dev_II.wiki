@@ -184,7 +184,7 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
 * _Réalisation particulièrement intéressante → ajouter lien GitHub_
   * création de la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) permettant de générer ou mettre à jour des fichiers JSON contenant les cartes d’un chapitre.
 * _Explications claires et structurées_
-  * - Nous avons rédigé les *user stories* ensemble afin d’élaborer le cahier des charges.
+  * Nous avons rédigé les *user stories* ensemble afin d’élaborer le cahier des charges.
 
 ### _Exemples supplémentaires possibles :_
 * _Application exploitant une base de données_
