@@ -9,8 +9,9 @@ STEVANT William
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-Nous avons tous créé un cahier des charges différents pour ensuite mettre en commun en en créant un qui regroupe le meilleur de chacun.
-**Voci mon cahier des charges original**
+Nous avons chacun rédigé un cahier des charges différent, puis nous les avons mis en commun afin d’en créer un unique regroupant les meilleures idées de chacun.
+*Voici mon cahier des charges original :*
+
 ```md
 # Cahier des charges
 ## Demande de Mr. Jean-Révise - 30 octobre 2025
@@ -82,9 +83,8 @@ def set_niveau(self, niveau):
 ***
 
 ### 5. Séance 2 — Containers
-_Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._  
-stoquage des données dans des JSON  
-la fonction `sauvegarder_cartes` modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
+_Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._    
+La fonction `sauvegarder_cartes` qui se trouve dans la class `Chapitres` modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
 
 ```py
 # ----------- dans la class Chapitres -------------
@@ -111,8 +111,8 @@ def jsonification(self): # on met la carte en json pour la sauvgarde
 ***
 
 ### 6. Séance 2 — Exception
-_Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
-Je n'ai pas fait d'exception personaliser mais j'ai quand même capturer une une erreur quand le fichier json n'est pas trouver.
+_Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._  
+Je n'ai pas fait d'exception personaliser mais j'ai quand même attraper une erreur quand le fichier json n'est pas trouver.
 
 ```py
 def charger_cartes(self):# On récupère les cartes depuis le json
@@ -155,7 +155,7 @@ Aucun
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_
 
-* je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe a l'aide des import.  
+* Je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe a l'aide des import.  
 * Je me suis occupé de créé le repository sur GitHub et de la partie projet.
 
 ***
