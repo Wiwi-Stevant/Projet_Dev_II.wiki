@@ -59,6 +59,8 @@ Fonctionnalités supplémentaires :
 Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en créé un ensemble.
 <img width="633" height="620" alt="Screenshot 2025-11-13 121748" src="https://github.com/user-attachments/assets/297b5afb-36fe-4245-8fac-6d54ff9d2de4" />
 
+***
+
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 _Principes orienté-objet : définir, instancier et utiliser._  
@@ -66,19 +68,24 @@ J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fic
 
 [Lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
+***
 
 ### 4. Séance 2 — @property
 _@property : utilisation des getters et setters._  
 A la ligne 9 du fichier `carte.py`, j'ai utilisé un [setteur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2) pour modifier le niveau de connaissance d'une carte
+
 ```py
 def set_niveau(self, niveau):
     self.niveau = niveau
 ```
 
+***
+
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._  
 stoquage des données dans des JSON  
-la fonction sauvegarder_cartes modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
+la fonction `sauvegarder_cartes` modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
+
 ```py
 # ----------- dans la class Chapitres -------------
 
@@ -101,10 +108,12 @@ def jsonification(self): # on met la carte en json pour la sauvgarde
     }
 ```
 
+***
+
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
+Je n'ai pas fait d'exception personaliser mais j'ai quand même capturer une une erreur quand le fichier json n'est pas trouver.
 
-dans ma fonction charger carte, j'ai fait une exception pour voir si le fichier json que nous cherchons existe bien.
 ```py
 def charger_cartes(self):# On récupère les cartes depuis le json
     fichier_path = self._get_data_path() 
@@ -126,12 +135,17 @@ def charger_cartes(self):# On récupère les cartes depuis le json
         print("Le Chapitre n'existe pas encore.")
 ```
 
+***
+
 ### 7. Séance 2 — Avancé
 _Utilisation d’au moins trois fonctionnalités parmi :_
 
 Aucun
 ***
 ## Valider le code produit
+
+***
+
 ### 8. Séance 3 — Spécifications et tests unitaires  
 Aucun
 
@@ -143,6 +157,8 @@ _Expliquer votre apport dans le projet :_
 
 * je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe a l'aide des import.  
 * Je me suis occupé de créé le repository sur GitHub et de la partie projet.
+
+***
 
 ### 10. Séance 3 — Git
 _Expliquer votre usage de Git :_
@@ -181,4 +197,4 @@ _Lister et expliquer, avec liens github, les éléments valorisants, par exemple
   * nous avons fait 2 fichier principal pour lancer le projet. un fichier `main.py` pour l'affichage console et le fichier `mainGUI.py` pour lancer le gui.
 ***
 
-_Dernière mise à jour : [17/12/2025]_
+_Dernière mise à jour : [20/12/2025]_
