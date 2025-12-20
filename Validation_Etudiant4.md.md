@@ -57,7 +57,7 @@ Fonctionnalités supplémentaires :
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML  
-Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en créé un ensemble.
+Comme pour le cahier des charges, nous en avons chacun rédigé un afin de pouvoir ensuite en créer un version commune.
 <img width="633" height="620" alt="Screenshot 2025-11-13 121748" src="https://github.com/user-attachments/assets/297b5afb-36fe-4245-8fac-6d54ff9d2de4" />
 
 ***
@@ -65,7 +65,7 @@ Comme pour le cahier des charges nous en avons tousse créé un pour ensuite en 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 _Principes orienté-objet : définir, instancier et utiliser._  
-J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fichier)
+J’ai séparé le fichier MVP en plusieurs modules, de manière à ce que chaque classe dispose de son propre fichier.
 
 [Lien vers le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
@@ -73,7 +73,8 @@ J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fic
 
 ### 4. Séance 2 — @property
 _@property : utilisation des getters et setters._  
-A la ligne 9 du fichier `carte.py`, j'ai utilisé un [setteur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2) pour modifier le niveau de connaissance d'une carte
+
+À la ligne 9 du fichier `carte.py`, j’ai utilisé un [setteur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2) afin de modifier le niveau de connaissance d’une carte.
 
 ```py
 def set_niveau(self, niveau):
@@ -84,7 +85,7 @@ def set_niveau(self, niveau):
 
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._    
-La fonction `sauvegarder_cartes` qui se trouve dans la class `Chapitres` modifie ou créé un nouveau fichier pour stoquer toutes les carte du chapitre dans des fichier json 
+La fonction `sauvegarder_cartes`, située dans la class `Chapitres`, modifie ou crée un fichier destiné à stocker toutes les cartes du chapitre au format JSON
 
 ```py
 # ----------- dans la class Chapitres -------------
@@ -112,7 +113,7 @@ def jsonification(self): # on met la carte en json pour la sauvgarde
 
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._  
-Je n'ai pas fait d'exception personaliser mais j'ai quand même attraper une erreur quand le fichier json n'est pas trouver.
+Je n’ai pas créé d’exception personnalisée, **mais** j’ai tout de même géré une erreur lorsque le fichier JSON n’est pas trouvé.
 
 ```py
 def charger_cartes(self):# On récupère les cartes depuis le json
@@ -138,14 +139,12 @@ def charger_cartes(self):# On récupère les cartes depuis le json
 ***
 
 ### 7. Séance 2 — Avancé
-_Utilisation d’au moins trois fonctionnalités parmi :_
-
+_Utilisation d’au moins trois fonctionnalités parmi :_  
 Aucun
-***
-## Valider le code produit
 
 ***
 
+## Valider le code produit  
 ### 8. Séance 3 — Spécifications et tests unitaires  
 Aucun
 
@@ -154,47 +153,47 @@ Aucun
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_
-
-* Je me suis occupé du fichier main, de la class carte et une partie de la class chapitre. En m'occupent du main je me suis charger de géré une partie de la mise en commun des parties des autres membres du groupe a l'aide des import.  
-* Je me suis occupé de créé le repository sur GitHub et de la partie projet.
+* Je me suis occupé en grande partie du fichier `main.py`, de la class `Carte` ainsi que d’une partie de la class `Chapitre`. En travaillant sur le main, j’ai également pris en charge une partie de l’intégration du travail des autres membres du groupe grâce aux imports.
+* J’ai créé le repository GitHub du projet ainsi que l’architecture du projet.
 
 ***
 
 ### 10. Séance 3 — Git
-_Expliquer votre usage de Git :_
-
-* _Avant le cours sur les commit je donnais des noms en expliquant vaguement ce que je faisais, et apres je me suis mis a fait des nom bref mais suffisamment précis tout en utilisant les bonnes pratiques_
-* _nombre de commits_ : 53
-* _utilisation de branches_ : non
-* _autres éléments pertinents_ : 
-  * création du repository, 
-  * Utilisation de la partie projet du GitHub
+_Expliquer votre usage de Git :_  
+* Avant le cours sur les commits, je donnais des noms assez vagues décrivant grossièrement ce que je faisais. Après ce cours, j’ai commencé à utiliser des noms plus courts mais suffisamment précis, tout en respectant les bonnes pratiques.
+* **Nombre de commits :** 53
+* **Utilisation de branches :** non
+* **Autres éléments pertinents :**
+  * Création du repository GitHub,
+  * Utilisation de la section Projects pour organiser le travail.
 
 ***
 
 ## Bonus
-_Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_
-
-* _Qualité du travail remarquable_
-  * 52 commit, 
+_Lister et expliquer, avec liens github, les éléments valorisants, par exemple:_  
+* **Qualité du travail remarquable**
+  * 53 commits, 
   * création de la class [Cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/modules/carte.py)
   * création en grande partie de la class [Chapitres](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/modules/chapitre.py)
-  * création nen grande partie du [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
+  * Réalisation en grande partie du fichier [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
 
 * _Concepts avancés bien utilisés_
-  * séparation des differentes class en different fichier et utilisation d'import pour pouvoir utilisé ses class
-  * séparation des class du MVP [voir le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
+  * séparation des différentes classes dans des fichiers distincts et utilisation d’imports pour pouvoir les exploiter correctement,
+  * restructuration des classes du MVP - [voir le commit](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1c6fb6e40fc65a71b56320c995e02825a8e45200)
 
 * _Réalisation particulièrement intéressante → ajouter lien GitHub_
-  * j'ai créé une fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) qui me permet de remplir / créé des fichier Json
+  * création de la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) permettant de générer ou mettre à jour des fichiers JSON contenant les cartes d’un chapitre.
 * _Explications claires et structurées_
-  * _Nous avons fait des user Story ensemble pour le cahiere des charges._
+  * - Nous avons rédigé les *user stories* ensemble afin d’élaborer le cahier des charges.
 
 ### _Exemples supplémentaires possibles :_
 * _Application exploitant une base de données_
-  * notre client nous demandais de faire un program fonctionnant en hors ligne donc j'ai créé [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) pour sauvrarder les donner que les utilisateur on entré.
+  * Notre client souhaitait une application fonctionnant hors ligne. J’ai donc créé la fonction [sauvegarder_cartes](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/12f27d93805a7569f663e7c02ad0f3b2f9594b28) afin d’enregistrer localement les données saisies par les utilisateurs au format JSON.
 * _Packaging complet d’une application (exécutable autonome)_
-  * nous avons fait 2 fichier principal pour lancer le projet. un fichier `main.py` pour l'affichage console et le fichier `mainGUI.py` pour lancer le gui.
+  * Nous avons conçu deux fichiers principaux pour lancer le projet :
+  * `main.py` pour l’affichage en console,
+  * `mainGUI.py` pour lancer l’interface graphique.
+
 ***
 
 _Dernière mise à jour : [20/12/2025]_
