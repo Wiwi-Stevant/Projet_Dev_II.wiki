@@ -84,19 +84,21 @@ _→ Ajouter le lien GitHub correspondant._
 
 
 ### 6. Séance 2 — Exception
-[Exception](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/cf2f0eb8323658a6c8d371ef1d28f946bae67ecf)
+[Exception](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/cf2f0eb8323658a6c8d371ef1d28f946bae67ecf)  
+```
 L'exception sert a prévenir l'utilisateur de manière clair qu'il a tenté de supprimer une carte avec un id inexistant
 création de l'exception : ligne 6,7
 son utilisation se trouve : ligne 59 à 64
+```
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
 
 _→ Ajouter le lien GitHub correspondant._
 
 
 ### 7. Séance 2 — Avancé
-[expression régulière](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a)  
-[fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7)  
-[décorateur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6)  
+* [expression régulière](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/702178493caf095bb10f0011be55bbfcd9fe635a)  
+* [fonction lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/48c633d49b64d76025fc19ed0724e55e80ac5df7)  
+* [décorateur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/011ae24982997a7c71814f9c6d157f3b859597d6)  
 ```
 * Ici pour l'expression régulière j'ai utilisé du regex qui permet de limiter les caractères  
   utilisables par l'utilisateur aux lettres minuscules, majuscules, accentuées , chiffres et espaces.
