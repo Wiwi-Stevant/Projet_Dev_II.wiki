@@ -69,8 +69,11 @@ J'ai sépare le fichier MVP en plusieurs modules (chaque classe a son propre fic
 
 ### 4. Séance 2 — @property
 _@property : utilisation des getters et setters._  
-
-[utilisation de setteur pour modifier le niveau de connaissance d'une carte](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2)
+A la ligne 9 du fichier `carte.py`, j'ai utilisé un [setteur](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/1a250baf32d1ca37d65b6fb50e23e1664066c9a2) pour modifier le niveau de connaissance d'une carte
+```py
+def set_niveau(self, niveau):
+    self.niveau = niveau
+```
 
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._  
