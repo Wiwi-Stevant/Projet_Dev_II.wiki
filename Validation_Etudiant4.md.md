@@ -9,8 +9,8 @@ STEVANT William
 
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
-Nous avons chacun rédigé un cahier des charges différent, puis nous les avons mis en commun afin d’en créer un unique regroupant les meilleures idées de chacun.
-*Voici mon cahier des charges original :*
+Nous avons chacun rédigé un cahier des charges différent, puis nous les avons mis en commun afin d’en créer un unique regroupant les meilleures idées de chacun.  
+**Voici mon cahier des charges original :**
 
 ```md
 # Cahier des charges
