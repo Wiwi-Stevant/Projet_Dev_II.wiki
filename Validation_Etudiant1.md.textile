@@ -136,9 +136,13 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 
 ### 7. Séance 2 — Avancé
 
-* [_filtres et lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/7ea2c32d90aee130fd3071f349e960572f16abab)
-* [maps et lambda](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/ab2d2ac9d420fa12d67f6adfe5626808e26fc966)
-* [_générateurs ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6dbe1e24bd212d4fb290f8e5c4e5c91f6cf5fc58)
+* [filtres et lambda : permet de cibler facilement les cartes difficiles dont le niveau est inférieur ou égal au seuil donné, afin de les revoir plus souvent pour renforcer l’apprentissage.](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/7ea2c32d90aee130fd3071f349e960572f16abab)
+
+
+* [maps et lambda : pour extraire les questions de chaque carte. Le résultat est converti en liste afin de faciliter son exploitation et pour l’affichage. ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/ab2d2ac9d420fa12d67f6adfe5626808e26fc966)
+
+
+* [_générateurs: permet d’itérer sur les cartes une à une, sans charger toutes les cartes d’un coup, et facilite le parcours séquentiel des cartes ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6dbe1e24bd212d4fb290f8e5c4e5c91f6cf5fc58)
 
 
 ***
@@ -146,7 +150,36 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
 
-[_Deux spécifications et Deux tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/d1501d5cfaade3c3dd6a1d1a6668e229ea457063)
+[ les PRE et POST : lignes 25 , 50](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/da672f2796bffe304038fb9fb467dac97a5001f6)
+
+[ tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/a252b597373b87ccc12fc73a9635a1a586f31f02)
+
+`1`
+| Élément testé | Valeur d’entrée |
+| ------------- | --------------- |
+| id            | 1               |
+| question      | "Q1"            |
+| reponse       | "R1"            |
+| img           | "img.png"       |
+| niveau        | 4               |
+
+| Résultat attendu | Description                                                    |
+| ---------------- | -------------------------------------------------------------- |
+| Dictionnaire     | Contient les clés "id", "question", "reponse", "img", "niveau" |
+| Valeurs          | Les valeurs correspondent exactement aux attributs de la carte |
+
+`2`
+| Situation            | Entrées                             |
+| -------------------- | ----------------------------------- |
+| Création du chapitre | Nom : `"Test"`                      |
+| Ajout carte 1        | Question : `"Q1"`, Réponse : `"R1"` |
+| Ajout carte 2        | Question : `"Q2"`, Réponse : `"R2"` |
+
+| Résultat attendu | Description                                        |
+| ---------------- | -------------------------------------------------- |
+| Nombre de cartes | Le chapitre contient exactement 2 cartes           |
+| Accès FlashCards | Les cartes sont accessibles via l’objet FlashCards |
+
 
 ***
 
