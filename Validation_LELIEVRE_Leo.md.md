@@ -171,7 +171,7 @@ _→ Ajouter le lien GitHub correspondant._
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_  
-Je me suis occupé principalement de la classe Quiz et de ses tests unitaires, j'ai fait la grosse partie du MVP et j'ai aidé dans la conception de l'interface graphique pour régler des problèmes. Nous nous concertions pour répartir les tâches.
+Je me suis occupé principalement de la classe Quiz, de toutes ses méthodes et de ses tests unitaires. J'ai fait la majeure partie des classe du MVP. J'ai aidé dans la conception de l'interface graphique pour régler des problèmes. Nous nous concertions pour répartir les tâches.
 
 _* en pratique_
 _* dans l’organisation_
@@ -181,7 +181,7 @@ _Expliquer votre usage de Git :_
 
 * _format de noms de commits_  
 J'utilise d'abord un mot clé pour dire dans quel fichier j'ai travaillé(Quiz, testUnit, GUI/IG, ...). Ensuite je met une description brève de ce qui a été fait
-* _nombre de commits_ : 18  
+* _nombre de commits_ : 20  
 au début je ne faisais que des gros commit quand j'avais fini d'implémenter ce que je voulais pendant ma session de travail, ensuite j'ai commencé a faire des plus petits commits pour pouvoir voir l'avancée de manière plus précise.
 * _utilisation de branches_  
 Nous avons préféré rester dans la branche main pour ne pas rencontrer de problèmes
