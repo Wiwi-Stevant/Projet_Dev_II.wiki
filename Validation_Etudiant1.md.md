@@ -126,7 +126,7 @@ _@property : utilisation des getters et setters._
 ### 5. Séance 2 — Containers
 _Structures de données en Python (listes, dictionnaires, ensembles, tuples…)._
 
-[Utilisation des Containers](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6f7f62a1c12834234f0696f79fcb1e6a86a984cf)
+[Utilisation des Containers: ligne 10, 15, 21](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6f7f62a1c12834234f0696f79fcb1e6a86a984cf)
 
 ### 6. Séance 2 — Exception
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
@@ -155,7 +155,7 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 
 `Mon apport dans le projet :`
 
-J’ai initialement créé les premières classes du projet, qui ont ensuite été modifiées et améliorées en équipe. Par la suite, je me suis principalement occupé de la classe FlashCards, en assurant sa conception et son intégration. J’ai également pris en charge une partie du fichier main, en particulier la gestion du lancement du jeu de flashcards.Et j’ai ajouté la fonctionnalité permettant d’associer une image à chaque carte, ce qui rend l’interface plus vivante et interactive. Nous nous sommes concertés pour répartir les tâches de manière efficace.
+J’ai initialement créé les premières classes du projet, qui ont ensuite été modifiées et améliorées en équipe. Par la suite, je me suis principalement occupé de la classe FlashCards, en assurant sa conception et son intégration. J’ai également pris en charge une partie du fichier main, en particulier la gestion du lancement du jeu de flashcards.Et j’ai aussi ajouté la fonctionnalité permettant d’associer une image à chaque carte, ce qui rend l’interface plus vivante et interactive. Nous nous sommes concertés pour répartir les tâches de manière efficace.
 _
 ### 10. Séance 3 — Git
 
