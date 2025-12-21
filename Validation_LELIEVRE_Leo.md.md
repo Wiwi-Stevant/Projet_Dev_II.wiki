@@ -86,8 +86,8 @@ _→ Ajouter le lien GitHub correspondant._
 ### 6. Séance 2 — Exception
 [Exception](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/cf2f0eb8323658a6c8d371ef1d28f946bae67ecf)  
 ```
-L'exception sert a prévenir l'utilisateur de manière clair qu'il a tenté de supprimer une carte avec un id inexistant
-création de l'exception : ligne 6,7
+L'exception sert a prévenir l'utilisateur de manière clair qu'il a tenté de supprimer une carte avec un id  
+inexistant création de l'exception : ligne 6,7
 son utilisation se trouve : ligne 59 à 64
 ```
 _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper._
