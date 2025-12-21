@@ -127,8 +127,40 @@ _Utilisation d’au moins trois fonctionnalités parmi :_
 ### 8. Séance 3 — Spécifications et tests unitaires
 [tests unitaires](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/285e6d06e7fd4cb2980bd471a01ff5c5196abfae)  
 ```
-
+Ici le premier test unitaire sert à voir si a la création d'un quiz le score est bien de 0 et que le chapitre  
+du quiz correspond bien au chapitre créé : ligne 53 à 55
+PRE :  
+- chapitre doit exister ou etre accepté par Chapitre() càd etre une chaine de caractères
+POST :  
+- les cartes du chapitres sont chargées
+- le score vaut 0
 ```
+| état initial | valeur de chapitre | valeur de retour | effet de la méthode |
+| --- | --- | --- | --- |
+| - | nom de chapitre existant | rien | le score = 0 |
+| - | nom de chapitre inexistant mais valide | rien | le score = 0, création d'une instance de chapitre, charger les cartes de chapitre|
+| - | nom de chapitre non valide | exception TypeError | PRE violée |
+```
+Le 2eme test unitaire sert a vérifier si la bonne réponse au quiz est bien traitée dans la méthode jouer() : ligne 61 à 66
+PRE :  
+- self.chapitre doit être une instance fonctionnelle de Chapitre()
+- le chapitre doit contenir au moins une carte
+- les différentes méthodes de la classe Carte doivent être fonctionnelles
+- la méthode tirer_cartes() doit être fonctionnelle
+POST :  
+- le quiz s'arrête lorsque l'utilisateur entre q comme réponse
+- le score doit etre >= 0
+- le score correspond au nombre de bonnes réponses données
+- le niveau de la carte est modifié en fonction de la réponse de l'utilisateur
+```
+| état initial | action utilisateur | valeur de retour | effet de la méthode |
+| --- | --- | --- | --- |
+| au moins 1 carte, score = 0 | utilisateur répond bien puis q | rien | carte connue → niveau+1, score+1 |
+| au moins 1 carte, score = 0 | utilisateur répond pas bien puis q | rien | carte pas connue → niveau-1, score=0 |
+| au moins 1 carte, score = 0 | utilisateur répond q | rien | score=0 |
+| au moins 1 carte, score = n | plusieurs réponses vrai et fausses | rien | score = nombre de bonnes réponses sur le nombre total de questions |
+| chapitre sans cartes | aucune | exception | PRE violée |
+
 _Deux spécifications bien rédigées._
 _Deux tests unitaires pertinents._
 
@@ -139,7 +171,7 @@ _→ Ajouter le lien GitHub correspondant._
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 _Expliquer votre apport dans le projet :_  
-Je me suis occupé principalement de la classe Quiz et de ses tests unitaires, j'ai fait la grosse partie du MVP et j'ai fait aidé dans la conception de l'interface graphique. Nous nous concertions pour répartir les tâches.
+Je me suis occupé principalement de la classe Quiz et de ses tests unitaires, j'ai fait la grosse partie du MVP et j'ai aidé dans la conception de l'interface graphique pour régler des problèmes. Nous nous concertions pour répartir les tâches.
 
 _* en pratique_
 _* dans l’organisation_
@@ -181,4 +213,4 @@ _### Exemples supplémentaires possibles :_
 
 ***
 
-_Dernière mise à jour : [20/12/2025]_
+_Dernière mise à jour : [21/12/2025]_
