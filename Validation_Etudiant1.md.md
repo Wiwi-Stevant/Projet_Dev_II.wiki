@@ -136,13 +136,13 @@ _Définir votre propre exception, l’utiliser à bon escient, la lancer et l’
 
 ### 7. Séance 2 — Avancé
 
-* [filtres et lambda ligne 62: permet de cibler facilement les cartes difficiles dont le niveau est inférieur ou égal au seuil donné, afin de les revoir plus souvent pour renforcer l’apprentissage.](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/7ea2c32d90aee130fd3071f349e960572f16abab)
+* [filtres et lambda ligne 62 : permet de cibler facilement les cartes difficiles dont le niveau est inférieur ou égal au seuil donné, afin de les revoir plus souvent pour renforcer l’apprentissage.](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/7ea2c32d90aee130fd3071f349e960572f16abab)
 
 
-* [maps et lambda : pour extraire les questions de chaque carte. Le résultat est converti en liste afin de faciliter son exploitation et pour l’affichage. ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/ab2d2ac9d420fa12d67f6adfe5626808e26fc966)
+* [maps et lambda ligne 56 : pour extraire les questions de chaque carte. Le résultat est converti en liste afin de faciliter son exploitation et pour l’affichage. ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/ab2d2ac9d420fa12d67f6adfe5626808e26fc966)
 
 
-* [_générateurs: permet d’itérer sur les cartes une à une, sans charger toutes les cartes d’un coup, et facilite le parcours séquentiel des cartes ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6dbe1e24bd212d4fb290f8e5c4e5c91f6cf5fc58)
+* [_générateurs ligne 46 , 87 : permet d’itérer sur les cartes une à une, sans charger toutes les cartes d’un coup, et facilite le parcours séquentiel des cartes ](https://github.com/Wiwi-Stevant/Projet_Dev_II/commit/6dbe1e24bd212d4fb290f8e5c4e5c91f6cf5fc58)
 
 
 ***
