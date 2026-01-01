@@ -39,12 +39,12 @@ Voici le résultat UML de notre groupe :
 * [Voir UML](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.1-Diagrammes-de-classes)
 > (++) Les diagrammes UML sont corrects et répondent au besoin.
 
-**2.2 EPIC / User stories**
+**2.2 EPIC / User stories**  
 Pour mieux cerner les besoins de notre projet, nous avons élaboré des EPIC stories en complément du cahier des charges.
 * [Voir les Epic / User stories](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.2-EPIC---User-stories)
 > (+) L’application est découpée en EPIC et User Stories.
 
-**2.3 Application obtenue**
+**2.3 Application obtenue**  
 Nous avons réalisé deux fichiers distincts pour lancer le projet :
 * [Main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py) : permet d’exécuter le programme en version console.
 * [MainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py) : permet d’exécuter le programme avec une interface graphique utilisateur.
@@ -52,17 +52,40 @@ Nous avons réalisé deux fichiers distincts pour lancer le projet :
 
 ***
 ### 3. Écrire une application Python en suivant les bonnes pratiques de programmation
-**3.1 Bonnes pratiques**
+**3.1 Bonnes pratiques**  
+Pour ce projet, nous avons veillé à respecter un maximum de bonnes pratiques :
+* Nous avons utilisé des noms de variables explicites, permettant de comprendre immédiatement leur utilité.
+* Nous avons respecté les conventions du style PEP8 :
+  * L’indentation utilisée est de 4 espaces.
+  * Une ligne vide est laissée entre chaque fonction.
+* Chaque classe est définie dans un fichier dédié.
+* L’organisation de nos fichiers est claire et structurée
 > (+) Respect des bonnes pratiques : choix des variables, style PEP8, structures de contrôle claires, mise en page…
 
-**3.2 IDE et Linter**
+**3.2 IDE et Linter**  
+Nous avons utilisé `Pylint` dans `Visual Studio Code` afin d’améliorer la qualité et la conformité de notre code au style PEP8.
+Les seuls éléments qui ne respectent pas entièrement la convention sont certaines lignes dépassant les 72 caractères. Nous avons toutefois fait de notre mieux pour réduire ces dépassements et suivre cette norme autant que possible. 
 > (+) Utilisation d’un IDE avec un linter adéquatement configuré.
 
 **3.3 MVP**
+Pour le **MVP**, nous avons opté pour une solution simple : des questions codées en dur et un affichage basique dans la console. Les questions s’affichent, puis la réponse apparaît lorsque l’utilisateur appuie sur une touche.  
+Nous avons néanmoins respecté les principes de la programmation orientée objet en structurant notre code autour de classes.
 * [Lien vers le fichier du MVP](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/MVP/mvpLeo.py)
 > (+) Un MVP a été réalisé.
 
-**3.4 Interface console**
+**3.4 Interface console**  
+Nous avons commencé par réaliser l'affichage en console. au démarage du programe 4 choix s'offre a nous : 
+```
+1. Lancer le quiz
+2. Lancer les flashcards
+3. Gérer les chapitres
+4. Quitter
+
+Veuillez entrer le numéro de l'option : 
+```
+Ce menu permet de choisir un action 
+***
+***
 [Lien vers le fichier main](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
 
