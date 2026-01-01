@@ -22,9 +22,10 @@ Afin de l’aider, nous avons conçu une application simple, agréable et utilis
 
 ***
 ## Projet
-### 1. Rédiger un cahier des charges fonctionnel
-**1.1 Cahier des Charges**
-
+### 1. Rédiger un cahier des charges fonctionnel  
+**1.1 Cahier des Charges**  
+Pour élaborer le cahier des charges, chaque membre du groupe en a d’abord rédigé un individuellement. Nous avons ensuite combiné ces documents afin de créer une version commune regroupant les meilleures idées de chacun.   
+Voici le cahier des charges final :  
 [Lien vers le cahier des charges](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/Cahier_des_charges.md)
 
 **Fournir le texte de la conversation réalisée avec le chatbot !**
@@ -33,7 +34,8 @@ Afin de l’aider, nous avons conçu une application simple, agréable et utilis
 ***
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 **2.1 Diagrammes de classes**
-Nous avons chacun réalisé un UML distinct, puis nous avons fusionné nos travaux afin d’obtenir un diagramme final intégrant les caractéristiques de chacun. Voici le résultat UML de notre groupe.
+Nous avons chacun réalisé un UML distinct, puis nous avons fusionné nos travaux afin d’obtenir un diagramme final intégrant les caractéristiques de chacun.  
+Voici le résultat UML de notre groupe :  
 * [Voir UML](https://github.com/Wiwi-Stevant/Projet_Dev_II/wiki/2.1-Diagrammes-de-classes)
 > (++) Les diagrammes UML sont corrects et répondent au besoin.
 
