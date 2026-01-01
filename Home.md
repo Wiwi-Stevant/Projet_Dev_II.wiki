@@ -84,8 +84,12 @@ Nous avons commencé par réaliser l'affichage en console. au démarage du progr
 Veuillez entrer le numéro de l'option : 
 ```
 Ce menu permet de choisir un action 
+
 ***
 ***
+***
+***
+
 [Lien vers le fichier main](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
 
