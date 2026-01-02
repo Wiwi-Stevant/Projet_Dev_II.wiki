@@ -136,16 +136,18 @@ README.md
 
 ***
 ### 4. Valider le code produit
-**4.1 Testing**
-[Tests](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/test/test_utilitaires.py)
-Nous avons différents tests de différentes classes fait grâce a unittest.
-Les tests sont dédiés aux classes Cartes, FlashCards et Quiz.
+**4.1 Testing**  
+[Tests](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/test/test_utilitaires.py)  
+Les tests unitaires du projet ont été réalisés a l'aide de unittest. Ils permettent de valider le bon fonctionnement des éléments importants de certaines classes
+Les tests sont dédiés aux classes Cartes, FlashCards et Quiz.  
 On peut tester : 
 * la jsonification des cartes
-* la génération des cartes
+* la génération des cartes au lancement du mode FlashCards
 * l'initialisation du quiz
 * le choix d'une carte valide pour une question
 * la gestion d'une réponse d'une question ouverte
+Chaque test et fait de manière isolée pour qu'aucun autre élément du jeu n'influence le test.
+Les tests couvrent les éléments les plus importants dans la gestion des cartes et d'un quiz
 > (++) Tests réalisés, politique de tests et code coverage.
 ***
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
