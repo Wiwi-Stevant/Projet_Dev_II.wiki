@@ -74,7 +74,7 @@ Nous avons néanmoins respecté les principes de la programmation orientée obje
 > (+) Un MVP a été réalisé.
 
 **3.4 Interface console**  
-Au lancement du `main.py` une fonction est executé pour afficher le menu ci-dessous. Quand nous sélectionnons une des options, une fonction specifique au choix s'execute.  
+Au lancement du [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py) une fonction est executé pour afficher le menu ci-dessous. Quand nous sélectionnons une des options, une fonction specifique au choix s'execute.  
 ```
  ===== Menu Principal =====
 Bonjour, quelle option souhaitez-vous exécuter ?
@@ -111,7 +111,7 @@ La bonne réponse était git pull
 ...
 ```
 Nous avons fait notre possible pour rendre l'affichage grphique agréable a utilisé en adhérant le plus possible le texte.
-[Lien vers le fichier main](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
+
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
 
 **3.5 Cohérence**
