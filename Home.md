@@ -145,7 +145,8 @@ On peut tester :
 * la génération des cartes au lancement du mode FlashCards
 * l'initialisation du quiz
 * le choix d'une carte valide pour une question
-* la gestion d'une réponse d'une question ouverte
+* la gestion d'une réponse d'une question ouverte  
+
 Chaque test et fait de manière isolée pour qu'aucun autre élément du jeu n'influence le test.
 Les tests couvrent les éléments les plus importants dans la gestion des cartes et d'un quiz
 > (++) Tests réalisés, politique de tests et code coverage.
