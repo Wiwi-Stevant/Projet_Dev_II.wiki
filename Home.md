@@ -137,8 +137,12 @@ README.md
 ***
 ### 4. Valider le code produit
 **4.1 Testing**
+Nous avons différents tests de différentes classes fait grâce a unittest.
+Les tests sont dédiés aux classes Cartes, FlashCards et Quiz.
+On peut tester : 
+* la jsonification des cartes
+* la génération des cartes
 > (++) Tests réalisés, politique de tests et code coverage.
-
 ***
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
 **5.1 Projet**
