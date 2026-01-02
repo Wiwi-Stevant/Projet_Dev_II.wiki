@@ -74,7 +74,7 @@ Nous avons néanmoins respecté les principes de la programmation orientée obje
 > (+) Un MVP a été réalisé.
 
 **3.4 Interface console**  
-Au lancement du [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py) une fonction est executé pour afficher le menu ci-dessous. Quand nous sélectionnons une des options, une fonction specifique au choix s'execute.  
+Au lancement du [main.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py), une fonction est exécutée afin d’afficher le menu présenté ci‑dessous. Lorsque l’utilisateur sélectionne une option, la fonction correspondant à ce choix est alors appelée.  
 ```
  ===== Menu Principal =====
 Bonjour, quelle option souhaitez-vous exécuter ?
@@ -110,19 +110,19 @@ Entrez votre réponse : git clone
 La bonne réponse était git pull
 ...
 ```
-Nous avons fait notre possible pour rendre l'affichage grphique agréable a utilisé en adhérant le plus possible le texte.
-
+Nous avons fait de notre mieux pour rendre l’affichage graphique agréable à utiliser, en alignant le texte de la manière la plus cohérente possible.  
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
 
 **3.5 Cohérence**
 > (+) Le code correspond aux diagrammes de classes.
 
-**3.6 Interface GUI**
-[Lien vers le fichier mainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py)
+**3.6 Interface GUI**  
+[Lien vers le fichier mainGUI.py](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/mainGUI.py)  
 > (+++) Programme Python interactif avec interface graphique claire et ergonomique.
 
 **3.7 Fichiers**  
-nous avons séparé le projet en plusieur fichier. voici l'architecture des fichier du projet.
+Nous avons séparé le projet en plusieur fichier.  
+Voici l'architecture des dossiers du projet.
 ```py
 |- data
    |- fichier de sauvgarde des chapitre 
@@ -143,13 +143,12 @@ nous avons séparé le projet en plusieur fichier. voici l'architecture des fich
    |- mvpFlashcard.py
    |- mvpQuiz.py
 |- test
-   |- unitaire.py
-   |- testMain.py
+   |- utilitaire.py
 main.py
 mainGUI.py
 README.md
 ```
-
+De plus, quand un utilisateur veux ajouté un nouveau chapitre, un JSON est créé. Et lorsque nous voulons récupérer les carte, on vas les cherché directement dans un JSON.  
 > (++) Manipulation de fichiers.
 
 **3.8 Qualité**
@@ -168,7 +167,7 @@ On peut tester :
 * le choix d'une carte valide pour une question
 * la gestion d'une réponse d'une question ouverte  
 
-Chaque test et fait de manière isolée pour qu'aucun autre élément du jeu n'influence le test.
+Chaque test est fait de manière isolée pour qu'aucun autre élément du jeu n'influence le test.
 Les tests couvrent les éléments les plus importants dans la gestion des cartes et d'un quiz
 > (++) Tests réalisés, politique de tests et code coverage.
 ***
@@ -177,6 +176,8 @@ Les tests couvrent les éléments les plus importants dans la gestion des cartes
 > (++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :
 
 1. Analyse
+* Nous avons parlé avec le client pour mieux comprendre ses attente par rapport au projet. 
+* Nous avons aussi longuement parlé entre nous pour savoir de quel maniere allons nous procéder 
 2. Planning
 3. Design
 4. Développement
@@ -186,4 +187,4 @@ Les tests couvrent les éléments les plus importants dans la gestion des cartes
 8. Évaluation
 
 ***
-_Dernière mise à jour : [17/12/2025]_
+_Dernière mise à jour : [02/01/2026]_
