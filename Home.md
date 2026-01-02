@@ -83,12 +83,43 @@ Nous avons commencé par réaliser l'affichage en console. au démarage du progr
 
 Veuillez entrer le numéro de l'option : 
 ```
-Ce menu permet de choisir un action 
+Au lancement du `main.py` une fonction est executé pour affichher le menu ci-dessus. Quand nous sélectionnons une des options, une fonction specifique au choix s'execute.  
 
-***
-***
-***
-***
+Nous avons fait notre possible pour rendre l'affichage grphique agréable a utilisé en adhérant le plus possible le texte.
+```
+ ===== Menu Principal =====
+Bonjour, quelle option souhaitez-vous exécuter ?
+    => 1. Lancer le quiz
+    => 2. Lancer les flashcards
+    => 3. Gérer les chapitres
+    => 4. Quitter
+
+Veuillez entrer le numéro de l'option : 1
+
+
+ ===== Quiz =====
+Quel chapitre voulez-vous utiliser pour le quiz ?
+ => chapitre vide
+ => exempleQuestions
+ => git
+ => pays
+ => projet dev 2
+ => test 2
+ => test
+ => toto
+
+Veuillez entrer le nom du chapitre : git
+
+ [===== git =====]
+Tapez 'q' pour quitter à tout moment.
+
+
+Question : quel commande permet de récuperer les modification de tout les autres utilisateur qui ont push leur code au préalable ?
+Entrez votre réponse : git clone 
+
+    => Mauvaise réponse !
+La bonne réponse était git pull
+...```
 
 [Lien vers le fichier main](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/main.py)
 > (+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
