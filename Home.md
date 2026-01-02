@@ -70,7 +70,7 @@ Les seuls éléments qui ne respectent pas entièrement la convention sont certa
 **3.3 MVP**
 Pour le **MVP**, nous avons opté pour une solution simple : des questions codées en dur et un affichage basique dans la console. Les questions s’affichent, puis la réponse apparaît lorsque l’utilisateur appuie sur une touche.  
 Nous avons néanmoins respecté les principes de la programmation orientée objet en structurant notre code autour de classes.
-* [Lien vers le fichier du MVP](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/MVP/mvpLeo.py)
+-> [Lien vers le fichier du MVP](https://github.com/Wiwi-Stevant/Projet_Dev_II/blob/main/MVP/mvpLeo.py)
 > (+) Un MVP a été réalisé.
 
 **3.4 Interface console**  
